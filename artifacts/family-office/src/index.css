@@ -79,6 +79,33 @@
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
+
+  /* ── DESIGN.md design-system tokens (additive, namespaced `ds`) ──
+     Registered in @theme so Tailwind emits utilities:
+       bg-ds-bg / text-ds-text / text-ds-text-secondary
+       border-ds-border / bg-ds-code-bg / rounded-ds-card
+     They are namespaced because the shadcn theme above already owns
+     --color-border / --color-background etc. — overriding those would
+     repaint the whole app. */
+  --color-ds-bg: #ffffff;
+  --color-ds-text: #111111;
+  --color-ds-text-secondary: #555555;
+  --color-ds-border: #e5e5e5;
+  --color-ds-code-bg: #f4f4f5;
+
+  /* 12px base radius for cards / containers (DESIGN.md §3) */
+  --radius-ds-card: 12px;
+
+  /* Spacing scale (DESIGN.md §2). Values match Tailwind's default
+     numeric scale, so p-1…p-8 / gap-4 already resolve identically;
+     these exist for var() use and explicit documentation. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
 }
 
 :root {
@@ -127,11 +154,33 @@
   --sidebar-accent-foreground: 218 42% 19%;
   --sidebar-ring: 145 33% 27%;
 
-  --app-font-sans: 'Inter', sans-serif;
+  --app-font-sans: 'Inter', 'Inter var', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --app-font-serif: 'Fraunces', Georgia, serif;
   --app-font-mono: 'JetBrains Mono', Menlo, monospace;
 
   --radius: 0.25rem;
+
+  /* ── DESIGN.md tokens as real :root custom properties ──
+     The @theme block above uses `inline`, so its values are substituted
+     into utilities and NOT emitted as CSS variables. Declared here too
+     so `var(--space-4)` / `var(--color-bg)` work in plain CSS and inline
+     styles. Existing shadcn tokens above are untouched. */
+  --space-1: 4px;
+  --space-2: 8px;   /* within groups / list items */
+  --space-3: 12px;
+  --space-4: 16px;  /* between groups (minimum) */
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --color-bg: #ffffff;
+  --color-text: #111111;
+  --color-text-secondary: #555555;
+  --color-border: #e5e5e5;
+  --color-code-bg: #f4f4f5;
+
+  /* Cards / surfaces base radius (DESIGN.md §3) */
+  --radius-card: 12px;
 }
 
 .dark {
@@ -180,9 +229,39 @@
   --sidebar-accent-foreground: 44 43% 88%;
   --sidebar-ring: 151 44% 44%;
 
-  --app-font-sans: 'Inter', sans-serif;
+  --app-font-sans: 'Inter', 'Inter var', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --app-font-serif: 'Fraunces', Georgia, serif;
   --app-font-mono: 'JetBrains Mono', Menlo, monospace;
+}
+
+@layer base {
+  /* ── DESIGN.md §1 base typography ───────────────────────────────── */
+  :root,
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: var(--app-font-sans);
+    line-height: 1.5;
+  }
+
+  /* Balanced headings, pretty paragraph wrapping */
+  h1, h2, h3, h4, h5, h6 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  /* Links: font-defined underline position, skip descenders */
+  a {
+    text-underline-position: from-font;
+    text-decoration-skip-ink: auto;
+  }
 }
 
 @layer base {
@@ -238,6 +317,55 @@
   .scrollbar-thin::-webkit-scrollbar-thumb {
     background: hsl(var(--muted));
     border-radius: 2px;
+  }
+
+  /* ── DESIGN.md §1 typographic helpers ───────────────────────────── */
+
+  /* Tabular figures for numbers in tables / changing values */
+  .tabular-nums-ds,
+  .font-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Cap long-form measure at 60–75 chars per line */
+  .long-form {
+    max-width: 65ch;
+  }
+
+  /* Explicit wrap helpers when the element-level defaults don't apply */
+  .text-balance-ds {
+    text-wrap: balance;
+  }
+
+  .text-pretty-ds {
+    text-wrap: pretty;
+  }
+
+  /* Card / surface treatment: 1px border + 12px radius (DESIGN.md §3) */
+  .ds-surface {
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+  }
+
+  /* Inline code treatment (DESIGN.md §3) */
+  .ds-code {
+    background: var(--color-code-bg);
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+    font-weight: 450;
+  }
+
+  /* Grouping rhythm (DESIGN.md §6): between-group gap ≥ 2× within-group */
+  .ds-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .ds-groups {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
   }
 }
 

@@ -1,3 +1,6 @@
+// Self-hosted Inter Variable (DESIGN.md §1 — primary typeface).
+// Loaded before index.css so the @font-face rules are registered first.
+import "@fontsource-variable/inter";
 import { createRoot } from "react-dom/client";
 import App from "./App";
 import "./index.css";

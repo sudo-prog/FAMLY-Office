@@ -150,7 +150,7 @@ export function Layout({ children, onOpenPalette }: LayoutProps) {
   }
 
   return (
-    <div className="relative min-h-screen w-full overflow-x-hidden bg-background pwa-canvas-bg-theme">
+    <div className="relative flex flex-row min-h-screen w-full overflow-x-hidden bg-background pwa-canvas-bg-theme">
       {/* Mobile overlay backdrop */}
       {menuOpen && (
         <div

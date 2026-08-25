@@ -13,6 +13,10 @@ node_modules/
 .env.local
 *.local
 .vercel
-.env*
+*.env*
 # But track .env.example as documentation
 !.env.example
+
+# Transient verification artifacts / sensitive captured state (do not commit)
+state.json
+verify-report.json

@@ -571,12 +571,12 @@ function AIWidget() {
             <div className="flex items-center gap-2 mb-2 text-xs bg-muted/30 rounded px-2 py-1.5 border border-border">
               <Upload className="w-3 h-3 text-muted-foreground" />
               <span className="text-muted-foreground truncate flex-1">{uploadedFile.name}</span>
-              <button onClick={() => setUploadedFile(null)} className="flex items-center justify-center text-muted-foreground hover:text-foreground p-1 md:p-0.5 h-6 w-6 md:h-5 md:w-5"><X className="w-3 h-3" /></button>
+              <button onClick={() => setUploadedFile(null)} title="Remove file" aria-label="Remove uploaded file" className="flex items-center justify-center text-muted-foreground hover:text-foreground p-1 md:p-0.5 h-6 w-6 md:h-5 md:w-5 min-w-[44px] min-h-[44px]"><X className="w-3 h-3" /></button>
             </div>
           )}
           <div className="flex items-center gap-2">
             <input ref={fileRef} type="file" accept=".txt,.csv,.md,.json" className="hidden" onChange={handleFile} />
-            <button onClick={() => fileRef.current?.click()} title="Upload document" className="text-muted-foreground hover:text-foreground transition-colors p-2 md:p-1.5 rounded-lg hover:bg-muted/30 flex-shrink-0 h-10 w-10 md:h-9 md:w-9">
+            <button onClick={() => fileRef.current?.click()} title="Upload document" aria-label="Upload document" className="text-muted-foreground hover:text-foreground transition-colors p-2 md:p-1.5 rounded-lg hover:bg-muted/30 flex-shrink-0 h-10 w-10 md:h-9 md:w-9 min-w-[44px] min-h-[44px]">
               <Upload className="w-4 h-4" />
             </button>
             <Input
@@ -718,7 +718,7 @@ const CustomizePanel = memo(function CustomizePanel({ visible, onClose, activeWi
             <h3 className="font-semibold text-foreground text-sm">Customize Widgets</h3>
             <p className="text-xs text-muted-foreground mt-0.5">Toggle widgets on or off</p>
           </div>
-          <button onClick={onClose} className="flex items-center justify-center text-muted-foreground hover:text-foreground"><X className="w-4 h-4" /></button>
+          <button onClick={onClose} title="Close" aria-label="Close customize widgets" className="min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-foreground"><X className="w-4 h-4" /></button>
         </div>
         <div className="flex-1 overflow-y-auto p-4 space-y-2">
           {(Object.keys(WIDGET_META) as WidgetId[]).map((id) => {
@@ -743,7 +743,7 @@ const CustomizePanel = memo(function CustomizePanel({ visible, onClose, activeWi
           })}
         </div>
         <div className="p-4 border-t border-border">
-          <button onClick={onReset} className="w-full text-xs text-muted-foreground hover:text-foreground py-2 transition-colors">Reset to default layout</button>
+          <button onClick={onReset} className="w-full text-xs text-muted-foreground hover:text-foreground py-2 min-h-[44px] transition-colors">Reset to default layout</button>
         </div>
       </div>
     </>

@@ -60,7 +60,10 @@ export function HelpButton() {
 
   return (
     <>
-      <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end gap-2">
+      <div
+        className="fixed z-50 flex flex-col items-end gap-2"
+        style={{ bottom: 'calc(env(safe-area-inset-bottom) + 1rem)', right: '1rem' }}
+      >
         {/* Tooltip — changes text after tour is completed */}
         <AnimatePresence>
           {pulse && !open && (
@@ -79,7 +82,7 @@ export function HelpButton() {
         {/* Floating button — swaps icon + aria-label after tour completion */}
         <motion.button
           onClick={handleOpen}
-          className="group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-primary text-primary-foreground shadow-lg hover:shadow-xl hover:bg-primary/90 transition-all flex items-center justify-center"
+          className="group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-primary text-primary-foreground shadow-lg hover:shadow-xl hover:bg-primary/90 transition-all flex items-center justify-center overflow-hidden"
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
           aria-label={tourCompleted ? "AI Chat" : "Take the tour"}

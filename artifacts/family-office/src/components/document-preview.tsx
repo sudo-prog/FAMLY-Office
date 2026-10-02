@@ -222,7 +222,7 @@ export function DocumentPreview({ doc, onClose, onSave }: DocumentPreviewProps) 
                   {saving ? <><Loader2 className="w-3 h-3 mr-1.5 animate-spin" />Saving…</> : saved ? "Saved ✓" : "Save Changes"}
                 </Button>
               )}
-              <button onClick={onClose} className="w-8 h-8 rounded-lg flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted/50 transition-colors">
+              <button onClick={onClose} aria-label="Close preview" className="w-8 h-8 min-w-[44px] min-h-[44px] rounded-lg flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted/50 transition-colors">
                 <X className="w-4 h-4" />
               </button>
             </div>
@@ -260,7 +260,7 @@ export function DocumentPreview({ doc, onClose, onSave }: DocumentPreviewProps) 
                     <p className="text-muted-foreground font-medium">No content yet</p>
                     <p className="text-muted-foreground/60 text-sm mt-1">Paste document text below to enable AI search and analysis</p>
                   </div>
-                  <button onClick={() => contentRef.current?.focus()} className="text-xs text-primary hover:underline">
+                  <button onClick={() => contentRef.current?.focus()} className="text-xs text-primary hover:underline min-h-[44px] px-2 -mx-2">
                     Click to start typing
                   </button>
                 </div>
@@ -306,7 +306,7 @@ export function DocumentPreview({ doc, onClose, onSave }: DocumentPreviewProps) 
                   <div className="flex gap-2">
                     <Button onClick={clearSign} size="sm" variant="outline" className="text-xs border-border">Clear</Button>
                     <Button onClick={acceptSign} size="sm" className="text-xs bg-primary text-primary-foreground">Accept & Insert</Button>
-                    <button onClick={() => setActiveTool("none")} className="flex items-center justify-center text-muted-foreground hover:text-foreground p-1"><X className="w-4 h-4" /></button>
+                    <button onClick={() => setActiveTool("none")} title="Close tool" aria-label="Close tool" className="flex items-center justify-center text-muted-foreground hover:text-foreground p-1 min-w-[44px] min-h-[44px]"><X className="w-3.5 h-3.5" /></button>
                   </div>
                 </div>
                 <canvas ref={canvasRef} width={700} height={120}

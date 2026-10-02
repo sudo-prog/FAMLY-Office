@@ -188,7 +188,7 @@ export default function EntityTax() {
                   type="range" min={0} max={100} step={5}
                   value={distributionPct}
                   onChange={(e) => setDistributionPct(Number(e.target.value))}
-                  className="w-full h-1.5 accent-primary rounded cursor-pointer"
+                  className="w-full h-1.5 accent-primary rounded cursor-pointer min-h-[44px]"
                 />
                 <div className="flex justify-between text-xs text-muted-foreground">
                   <span>0% (All Retained)</span>

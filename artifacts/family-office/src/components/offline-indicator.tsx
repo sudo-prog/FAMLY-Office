@@ -24,7 +24,7 @@ export function OfflineIndicator() {
         <>
           <Wifi className="w-4 h-4" />
           <span>Back online — syncing...</span>
-          <button onClick={() => setShowBanner(false)} className="ml-2 text-xs opacity-70 hover:opacity-100">✕</button>
+          <button onClick={() => setShowBanner(false)} aria-label="Dismiss offline banner" className="ml-2 text-xs opacity-70 hover:opacity-100 min-w-[44px] min-h-[44px] flex items-center justify-center">✕</button>
         </>
       ) : (
         <>

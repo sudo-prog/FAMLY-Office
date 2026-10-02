@@ -789,7 +789,7 @@ export default function Settings() {
           ))}
           <div className="flex items-center justify-between pt-1 border-t border-border">
             <p className="text-xs text-muted-foreground">Thresholds saved locally — changes take effect on next Dashboard refresh.</p>
-            <button onClick={resetThresholds} className="text-xs text-muted-foreground hover:text-foreground transition-colors">Reset to defaults</button>
+            <button onClick={resetThresholds} className="text-xs text-muted-foreground hover:text-foreground transition-colors min-h-[44px] px-2 -mx-2">Reset to defaults</button>
           </div>
         </CardContent>
       </Card>

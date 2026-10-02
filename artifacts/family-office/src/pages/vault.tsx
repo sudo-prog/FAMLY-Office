@@ -401,9 +401,9 @@ export default function Vault() {
           <span className={`text-[10px] font-mono uppercase ${cfg.color}`}>{doc.fileType}</span>
           {doc.year && <span className="text-[10px] text-muted-foreground font-mono">{doc.year}</span>}
         </div>
-        <div className="absolute top-2 right-2 opacity-0 group-hover:opacity-100 flex gap-1 transition-all" onClick={(e) => e.stopPropagation()}>
-          <button onClick={() => openEdit(doc)} className="p-2.5 rounded text-muted-foreground hover:text-foreground hover:bg-muted/60 min-h-[44px] min-w-[44px] flex items-center justify-center"><Pencil className="w-4 h-4" /></button>
-          <button onClick={(e) => handleDelete(doc.id, e)} className="p-2.5 rounded text-muted-foreground hover:text-destructive hover:bg-destructive/10 min-h-[44px] min-w-[44px] flex items-center justify-center"><Trash2 className="w-4 h-4" /></button>
+        <div className="absolute top-2 right-2 opacity-100 md:opacity-0 md:group-hover:opacity-100 flex gap-1 transition-all" onClick={(e) => e.stopPropagation()}>
+          <button onClick={() => openEdit(doc)} title="Edit" aria-label="Edit document" className="p-2.5 rounded text-muted-foreground hover:text-foreground hover:bg-muted/60 min-h-[44px] min-w-[44px] flex items-center justify-center"><Pencil className="w-4 h-4" /></button>
+          <button onClick={(e) => handleDelete(doc.id, e)} title="Delete" aria-label="Delete document" className="p-2.5 rounded text-muted-foreground hover:text-destructive hover:bg-destructive/10 min-h-[44px] min-w-[44px] flex items-center justify-center"><Trash2 className="w-4 h-4" /></button>
         </div>
       </div>
     );
@@ -600,8 +600,8 @@ export default function Vault() {
               { key: "encrypted", header: "Enc.", render: (doc: Doc): React.ReactNode => doc.encrypted ? <Lock className="w-3.5 h-3.5 text-emerald-500" /> : null, className: "w-16" },
               { key: "actions", header: "", render: (doc: Doc): React.ReactNode => (
                 <div className="flex items-center gap-1">
-                  <button onClick={() => openEdit(doc)} className="text-muted-foreground hover:text-foreground p-1"><Pencil className="w-3.5 h-3.5" /></button>
-                  <button onClick={(e) => handleDelete(doc.id, e)} className="text-muted-foreground hover:text-destructive p-1"><Trash2 className="w-3.5 h-3.5" /></button>
+                  <button onClick={() => openEdit(doc)} title="Edit" aria-label="Edit document" className="text-muted-foreground hover:text-foreground p-1 min-w-[44px] min-h-[44px] flex items-center justify-center"><Pencil className="w-3.5 h-3.5" /></button>
+                  <button onClick={(e) => handleDelete(doc.id, e)} title="Delete" aria-label="Delete document" className="text-muted-foreground hover:text-destructive p-1 min-w-[44px] min-h-[44px] flex items-center justify-center"><Trash2 className="w-3.5 h-3.5" /></button>
                 </div>
               ), className: "w-16" }
             ]}

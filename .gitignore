@@ -20,3 +20,9 @@ node_modules/
 # Transient verification artifacts / sensitive captured state (do not commit)
 state.json
 verify-report.json
+
+# Containment/trash folders (consolidation artifacts, do not push)
+_CONTAINMENT*/
+_TRASH*.tar.gz
+_TRASH_*/
+BACKUP_*/

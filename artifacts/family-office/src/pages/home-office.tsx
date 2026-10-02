@@ -190,7 +190,7 @@ function Dashboard({ onTabChange }: { onTabChange: (t: Tab) => void }) {
         <Card className="bg-card border-border">
           <CardHeader className="pb-2 flex flex-row items-center justify-between">
             <CardTitle className="text-sm text-muted-foreground font-medium">Recent Invoices</CardTitle>
-            <button onClick={() => onTabChange("invoices")} className="text-xs text-primary hover:underline">View all →</button>
+            <button onClick={() => onTabChange("invoices")} className="text-xs text-primary hover:underline min-h-[44px] px-2 -mx-2">View all →</button>
           </CardHeader>
           <CardContent className="p-0">
             <Table>
@@ -302,7 +302,7 @@ function Invoices() {
       <div className="flex items-center gap-3">
         <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search invoices…" className="pl-8 bg-muted/30 border-border h-8 text-sm" /></div>
         <div className="flex gap-1 bg-muted/30 border border-border rounded-md p-0.5 flex-wrap">
-          {["all", "draft", "sent", "paid", "overdue"].map(s => <button key={s} onClick={() => setStatusFilter(s)} className={`px-2.5 py-1 rounded text-xs capitalize transition-colors ${statusFilter === s ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>{s}</button>)}
+          {["all", "draft", "sent", "paid", "overdue"].map(s => <button key={s} onClick={() => setStatusFilter(s)} className={`px-2.5 py-1 min-h-[44px] rounded text-xs capitalize transition-colors ${statusFilter === s ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>{s}</button>)}
         </div>
         <Button onClick={() => setAiOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground h-8 text-xs min-h-[44px]"><Sparkles className="w-3 h-3" /> AI</Button>
         <Button onClick={openCreate} size="sm" disabled={!isOnline} className="gap-1.5 bg-primary text-primary-foreground h-8 text-xs min-h-[44px]"><Plus className="w-3.5 h-3.5" /> New Invoice</Button>
@@ -337,11 +337,11 @@ function Invoices() {
                   <TableCell><span className={`text-[10px] px-2 py-0.5 rounded-full border ${cfg.color}`}>{cfg.label}</span></TableCell>
                   <TableCell className="text-right font-mono text-sm">{fmtFull(inv.total)}</TableCell>
                   <TableCell>
-                    <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all">
-                      {!inv.paid && inv.status !== "cancelled" && <button onClick={() => markPaid(inv)} title="Mark paid" className="p-1 text-emerald-500 hover:bg-emerald-500/10 rounded"><Check className="w-3.5 h-3.5" /></button>}
-                      <button onClick={() => printInvoice(inv)} title="Print" className="p-1 text-muted-foreground hover:text-foreground hover:bg-muted/50 rounded"><Printer className="w-3.5 h-3.5" /></button>
-                      <button onClick={() => openEdit(inv)} className="p-1 text-muted-foreground hover:text-foreground hover:bg-muted/50 rounded"><Pencil className="w-3.5 h-3.5" /></button>
-                      <button onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete invoice?")) return; await deleteInv.mutateAsync(inv.id); }} className="p-1 text-muted-foreground hover:text-destructive hover:bg-destructive/10 rounded"><Trash2 className="w-3.5 h-3.5" /></button>
+                    <div className="flex items-center gap-1 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all">
+                      {!inv.paid && inv.status !== "cancelled" && <button onClick={() => markPaid(inv)} title="Mark paid" aria-label="Mark paid" className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-emerald-500 hover:bg-emerald-500/10 rounded"><Check className="w-3.5 h-3.5" /></button>}
+                      <button onClick={() => printInvoice(inv)} title="Print" aria-label="Print invoice" className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted/50 rounded"><Printer className="w-3.5 h-3.5" /></button>
+                      <button onClick={() => openEdit(inv)} title="Edit" aria-label="Edit invoice" className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted/50 rounded"><Pencil className="w-3.5 h-3.5" /></button>
+                      <button title="Delete" aria-label="Delete invoice" onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete invoice?")) return; await deleteInv.mutateAsync(inv.id); }} className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-destructive hover:bg-destructive/10 rounded"><Trash2 className="w-3.5 h-3.5" /></button>
                     </div>
                   </TableCell>
                 </TableRow>
@@ -456,9 +456,9 @@ function Clients() {
                 <div className="w-9 h-9 rounded-full bg-primary/10 border border-primary/20 flex items-center justify-center flex-shrink-0">
                   <span className="text-primary font-serif text-sm font-bold">{c.name[0].toUpperCase()}</span>
                 </div>
-                <div className="flex gap-1 opacity-0 group-hover:opacity-100 transition-all">
-                  <button onClick={() => openEdit(c)} className="p-1 text-muted-foreground hover:text-foreground rounded"><Pencil className="w-3 h-3" /></button>
-                  <button onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete client?")) return; await deleteClient.mutateAsync(c.id); }} className="p-1 text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
+                <div className="flex gap-1 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all">
+                  <button onClick={() => openEdit(c)} title="Edit" aria-label="Edit client" className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-foreground rounded"><Pencil className="w-3 h-3" /></button>
+                  <button title="Delete" aria-label="Delete client" onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete client?")) return; await deleteClient.mutateAsync(c.id); }} className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
                 </div>
               </div>
               <h3 className="font-semibold text-sm text-foreground">{c.name}</h3>
@@ -568,9 +568,9 @@ function Expenses() {
                   <TableCell className="text-xs text-muted-foreground">{e.supplier ?? "—"}</TableCell>
                   <TableCell className="text-right font-mono text-sm">{fmtFull(e.amount)}</TableCell>
                   <TableCell>
-                    <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all">
-                      <button onClick={() => openEdit(e)} className="p-1 text-muted-foreground hover:text-foreground rounded"><Pencil className="w-3 h-3" /></button>
-                      <button onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete expense?")) return; await deleteExp.mutateAsync(e.id); }} className="p-1 text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
+                    <div className="flex items-center gap-1 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all">
+                      <button onClick={() => openEdit(e)} title="Edit" aria-label="Edit expense" className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-foreground rounded"><Pencil className="w-3 h-3" /></button>
+                      <button title="Delete" aria-label="Delete expense" onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete expense?")) return; await deleteExp.mutateAsync(e.id); }} className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
                     </div>
                   </TableCell>
                 </TableRow>
@@ -687,9 +687,9 @@ function TimeTracker() {
                 <TableCell className="text-right font-mono text-sm">{e.hours.toFixed(2)}h</TableCell>
                 <TableCell className="text-right font-mono text-sm text-muted-foreground">{e.hourlyRate ? fmtFull(e.hours * e.hourlyRate) : "—"}</TableCell>
                 <TableCell>
-                  <div className="flex items-center gap-1 opacity-0 group-hover:opacity-100 transition-all">
-                    <button onClick={() => openEdit(e)} className="p-1 text-muted-foreground hover:text-foreground rounded"><Pencil className="w-3 h-3" /></button>
-                    <button onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete entry?")) return; await deleteEntry.mutateAsync(e.id); }} className="p-1 text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
+                  <div className="flex items-center gap-1 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all">
+                    <button onClick={() => openEdit(e)} title="Edit" aria-label="Edit entry" className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-foreground rounded"><Pencil className="w-3 h-3" /></button>
+                    <button title="Delete" aria-label="Delete entry" onClick={async () => { if (!isOnline) { toast.error("You're offline — changes cannot be saved."); return; } if (!demoConfirm("Delete entry?")) return; await deleteEntry.mutateAsync(e.id); }} className="p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
                   </div>
                 </TableCell>
               </TableRow>

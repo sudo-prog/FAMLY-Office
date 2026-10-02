@@ -138,7 +138,7 @@ function RebalancingSheet({
         <div className="space-y-5">
           <div className="flex items-center justify-between">
             <div className="text-sm text-muted-foreground">Total targets: <span className={`font-mono ${Math.abs(totalTarget - 100) > 1 ? "text-destructive" : "text-emerald-500"}`}>{totalTarget.toFixed(0)}%</span> <span className="text-xs">(should be 100%)</span></div>
-            <button onClick={resetTargets} className="text-xs text-muted-foreground hover:text-foreground transition-colors">Reset to defaults</button>
+            <button onClick={resetTargets} className="text-xs text-muted-foreground hover:text-foreground transition-colors min-h-[44px] px-2 -mx-2">Reset to defaults</button>
           </div>
 
           <Card className="bg-muted/20 border-border overflow-hidden">
@@ -169,7 +169,7 @@ function RebalancingSheet({
                             type="range" min="0" max="100" step="1"
                             value={targetPct}
                             onChange={(e) => updateTarget(cat, Number(e.target.value))}
-                            className="flex-1 h-1.5 accent-primary rounded cursor-pointer"
+                            className="flex-1 h-1.5 accent-primary rounded cursor-pointer min-h-[44px]"
                           />
                           <span className="text-xs font-mono w-8 text-right tabular-nums">{targetPct}%</span>
                         </div>
@@ -627,14 +627,14 @@ export default function Assets() {
               <div className="space-y-1.5">
                 <Label className="text-sm text-muted-foreground">Category *</Label>
                 <select value={form.category} onChange={(e) => setForm({ ...form, category: e.target.value })}
-                  className="w-full h-9 rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
+                  className="w-full h-9 min-h-[44px] rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
                   {CATEGORIES.map((c) => <option key={c} value={c}>{formatCategory(c)}</option>)}
                 </select>
               </div>
               <div className="space-y-1.5">
                 <Label className="text-sm text-muted-foreground">Currency</Label>
                 <select value={form.currency} onChange={(e) => setForm({ ...form, currency: e.target.value })}
-                  className="w-full h-9 rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
+                  className="w-full h-9 min-h-[44px] rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
                   {CURRENCIES.map((c) => <option key={c} value={c}>{c}</option>)}
                 </select>
               </div>

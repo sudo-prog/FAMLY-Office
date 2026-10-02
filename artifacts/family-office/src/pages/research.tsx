@@ -199,7 +199,7 @@ function CodeBlock({ code }: { code: string }) {
     <div className="rounded-xl border border-border overflow-hidden bg-[#0a0f16]">
       <div className="flex items-center justify-between px-4 py-2 bg-muted/20 border-b border-border">
         <div className="flex items-center gap-2"><FileCode className="w-3.5 h-3.5 text-primary" /><span className="text-xs font-mono text-muted-foreground">TSX · React · shadcn/ui · Tailwind</span></div>
-        <button onClick={copy} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors">
+        <button onClick={copy} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors min-h-[44px] px-2 -mx-2">
           {copied ? <><Check className="w-3 h-3 text-emerald-400" /> Copied!</> : <><Copy className="w-3 h-3" /> Copy</>}
         </button>
       </div>
@@ -284,7 +284,7 @@ function ResearchPanel() {
           </div>
 
           <div>
-            <button onClick={() => setShowOptions(o => !o)} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors">
+            <button onClick={() => setShowOptions(o => !o)} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors min-h-[44px] px-2 -mx-2">
               {showOptions ? <ChevronUp className="w-3 h-3" /> : <ChevronDown className="w-3 h-3" />}
               Research options &amp; depth
             </button>
@@ -426,7 +426,7 @@ function SavedReports() {
   if (active) return (
     <div className="space-y-4">
       <div className="flex items-center gap-3">
-        <button onClick={() => setActive(null)} className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
+        <button onClick={() => setActive(null)} className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground min-h-[44px] px-2 -mx-2">
           <ChevronRight className="w-3.5 h-3.5 rotate-180" /> All Reports
         </button>
         <span className="text-muted-foreground/30">·</span>
@@ -461,7 +461,8 @@ function SavedReports() {
                 {r.webSearched && <Badge variant="outline" className="text-[10px] border-blue-400/30 text-blue-400">Web</Badge>}
               </div>
               <button onClick={e => { e.stopPropagation(); if (confirm("Delete report?")) delReport.mutate(r.id); }}
-                className="opacity-0 group-hover:opacity-100 p-1 text-muted-foreground hover:text-destructive rounded transition-all">
+                className="opacity-100 md:opacity-0 md:group-hover:opacity-100 p-1 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-destructive rounded transition-all"
+                title="Delete" aria-label="Delete report">
                 <Trash2 className="w-3 h-3" />
               </button>
             </div>
@@ -538,7 +539,7 @@ function ComponentBuilder({ seedDescription }: { seedDescription?: string }) {
             <p className="text-[10px] text-muted-foreground/60 uppercase tracking-wide mb-2">Quick presets</p>
             <div className="flex flex-wrap gap-1.5">
               {COMPONENT_PRESETS.map((p, i) => (
-                <button key={i} onClick={() => setDesc(p)} className="text-[11px] px-2.5 py-1 rounded-md bg-muted/30 border border-border text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors text-left">
+                <button key={i} onClick={() => setDesc(p)} className="text-[11px] px-2.5 py-1 min-h-[44px] rounded-md bg-muted/30 border border-border text-muted-foreground hover:text-foreground hover:border-primary/40 transition-colors text-left">
                   {p.slice(0, 52)}…
                 </button>
               ))}
@@ -576,7 +577,7 @@ function ComponentBuilder({ seedDescription }: { seedDescription?: string }) {
           {activeComp
             ? (
               <div className="space-y-3">
-                <button onClick={() => setActiveComp(null)} className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground">
+                <button onClick={() => setActiveComp(null)} className="flex items-center gap-1 text-xs text-muted-foreground hover:text-foreground min-h-[44px] px-2 -mx-2">
                   <ChevronRight className="w-3.5 h-3.5 rotate-180" /> Back to list
                 </button>
                 <CodeBlock code={activeComp.code} />
@@ -591,9 +592,9 @@ function ComponentBuilder({ seedDescription }: { seedDescription?: string }) {
                       <p className="text-sm text-foreground font-medium truncate">{c.name}</p>
                       <p className="text-xs text-muted-foreground/60 truncate">{c.description}</p>
                     </div>
-                    <div className="flex gap-1 opacity-0 group-hover:opacity-100 transition-all">
-                      <button onClick={() => setActiveComp(c)} className="p-1.5 text-muted-foreground hover:text-foreground rounded" title="View code"><Play className="w-3 h-3" /></button>
-                      <button onClick={() => { if (confirm("Delete?")) delComp.mutate(c.id); }} className="p-1.5 text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
+                    <div className="flex gap-1 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-all">
+                      <button onClick={() => setActiveComp(c)} title="View code" aria-label="View code" className="p-1.5 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-foreground rounded"><Play className="w-3 h-3" /></button>
+                      <button title="Delete" aria-label="Delete component" onClick={() => { if (confirm("Delete?")) delComp.mutate(c.id); }} className="p-1.5 min-w-[44px] min-h-[44px] flex items-center justify-center text-muted-foreground hover:text-destructive rounded"><Trash2 className="w-3 h-3" /></button>
                     </div>
                   </div>
                 ))}
@@ -974,7 +975,7 @@ function BusinessPlanPanel() {
       {/* Header bar */}
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <button onClick={() => { reset(); setStep("form"); setSavedId(null); }} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors">
+          <button onClick={() => { reset(); setStep("form"); setSavedId(null); }} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground min-h-[44px] px-2 -mx-2 transition-colors">
             <ChevronLeft className="w-3.5 h-3.5" /> Back
           </button>
           <div className="h-4 w-px bg-border" />
@@ -1215,7 +1216,7 @@ function GrantPanel() {
   const ResultHeader = ({ icon: Icon, title, badge }: { icon: React.ElementType; title: string; badge?: string }) => (
     <div className="flex items-center justify-between mb-4">
       <div className="flex items-center gap-3">
-        <button onClick={() => { reset(); setGrantStep("search"); setSavedId(null); }} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors">
+        <button onClick={() => { reset(); setGrantStep("search"); setSavedId(null); }} className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground min-h-[44px] px-2 -mx-2 transition-colors">
           <ChevronLeft className="w-3.5 h-3.5" /> Back
         </button>
         <div className="h-4 w-px bg-border" />

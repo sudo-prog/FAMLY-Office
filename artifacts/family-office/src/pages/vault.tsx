@@ -415,7 +415,7 @@ export default function Vault() {
       <div className="space-y-6 pb-8">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <button onClick={() => setIsolatedFolder(null)} className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors">
+            <button onClick={() => setIsolatedFolder(null)} className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors min-h-[44px]">
               <ArrowLeft className="w-4 h-4" /> Back to Vault
             </button>
             <span className="text-muted-foreground">/</span>
@@ -647,7 +647,7 @@ export default function Vault() {
           <div className="space-y-2 mt-2">
             {folderNames.map((f) => (
               <button key={f} onClick={() => moveToFolder(f)}
-                className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg bg-muted/20 border border-border hover:border-primary/40 hover:text-foreground text-sm text-muted-foreground transition-colors">
+                className="w-full flex items-center gap-3 px-3 py-2.5 rounded-lg bg-muted/20 border border-border hover:border-primary/40 hover:text-foreground text-sm text-muted-foreground transition-colors min-h-[44px]">
                 <Folder className="w-4 h-4 text-primary" />
                 {f}
                 <span className="ml-auto text-xs text-muted-foreground/60">{folderMap[f]?.length ?? 0} docs</span>
@@ -693,7 +693,7 @@ export default function Vault() {
               <div className="space-y-1.5">
                 <Label className="text-sm text-muted-foreground">Type</Label>
                 <select value={form.fileType} onChange={(e) => setForm({ ...form, fileType: e.target.value })}
-                  className="w-full h-9 rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
+                  className="w-full h-9 min-h-[44px] rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
                   {FILE_TYPES.map((t) => <option key={t} value={t}>{t.charAt(0).toUpperCase() + t.slice(1)}</option>)}
                 </select>
               </div>
@@ -713,7 +713,7 @@ export default function Vault() {
               </datalist>
             </div>
             <div className="flex items-center gap-2.5">
-              <input id="enc" type="checkbox" checked={form.encrypted} onChange={(e) => setForm({ ...form, encrypted: e.target.checked })} className="w-4 h-4 accent-primary" />
+              <input id="enc" type="checkbox" checked={form.encrypted} onChange={(e) => setForm({ ...form, encrypted: e.target.checked })} className="w-4 h-4 min-h-[44px] min-w-[44px] md:min-h-0 md:min-w-0 accent-primary" />
               <Label htmlFor="enc" className="text-sm text-muted-foreground cursor-pointer">Mark as encrypted</Label>
             </div>
             <div className="space-y-1.5">
@@ -762,10 +762,10 @@ export default function Vault() {
                 </p>
                 <div className="flex gap-2">
                   <button onClick={() => setCsvRows((r) => r.map((x) => ({ ...x, selected: true })))}
-                    className="text-xs text-primary hover:underline">Select all</button>
+                    className="text-xs text-primary hover:underline min-h-[44px] md:min-h-0">Select all</button>
                   <span className="text-muted-foreground">·</span>
                   <button onClick={() => setCsvRows((r) => r.map((x) => ({ ...x, selected: false })))}
-                    className="text-xs text-muted-foreground hover:text-foreground hover:underline">Clear</button>
+                    className="text-xs text-muted-foreground hover:text-foreground hover:underline min-h-[44px] md:min-h-0">Clear</button>
                 </div>
               </div>
 

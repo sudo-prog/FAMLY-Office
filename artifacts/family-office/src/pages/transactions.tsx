@@ -287,7 +287,7 @@ export default function Transactions() {
         <div className="flex gap-1 bg-muted/30 border border-border rounded-md p-1 overflow-x-auto">
           {(["all", "income", "expense", "transfer"] as const).map((t) => (
             <button key={t} onClick={() => setTypeFilter(t)}
-              className={`px-3 py-2 rounded text-xs font-medium transition-colors whitespace-nowrap ${typeFilter === t ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>
+              className={`px-3 py-2 min-h-[44px] rounded text-xs font-medium transition-colors whitespace-nowrap ${typeFilter === t ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>
               {t.charAt(0).toUpperCase() + t.slice(1)}
             </button>
           ))}
@@ -369,8 +369,8 @@ export default function Transactions() {
               </select>
             </div>
             <div className="flex items-center gap-2.5">
-              <input id="taxded" type="checkbox" checked={form.taxDeductible} onChange={(e) => setForm({ ...form, taxDeductible: e.target.checked })} className="w-4 h-4 accent-primary" />
-              <Label htmlFor="taxded" className="text-sm text-muted-foreground cursor-pointer">Mark as tax deductible expense</Label>
+              <input id="taxded" type="checkbox" checked={form.taxDeductible} onChange={(e) => setForm({ ...form, taxDeductible: e.target.checked })} className="w-4 h-4 accent-primary min-h-[44px] min-w-[44px] md:min-h-0 md:min-w-0" />
+              <Label htmlFor="taxded" className="text-sm text-muted-foreground cursor-pointer min-h-[44px] flex items-center">Mark as tax deductible expense</Label>
             </div>
             <DialogFooter className="mt-6 pb-safe">
               <Button type="button" variant="ghost" onClick={() => { setOpen(false); setForm(emptyForm); setEditId(null); }} className="text-muted-foreground h-11 min-h-[44px]">Cancel</Button>

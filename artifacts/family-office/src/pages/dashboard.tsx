@@ -346,19 +346,19 @@ function QuickAddWidget() {
         <DialogContent className="bg-card border-border max-w-sm max-w-[95vw]">
           <DialogHeader><DialogTitle className="font-serif text-lg">Quick Transaction</DialogTitle></DialogHeader>
           <form onSubmit={submit} className="space-y-3 mt-2">
-            <Input value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} placeholder="Description" className="bg-muted/30 border-border" required />
+            <Input value={form.description} onChange={(e) => setForm({ ...form, description: e.target.value })} placeholder="Description" className="bg-muted/30 border-border min-h-[44px]" required />
             <div className="grid grid-cols-2 gap-2">
-              <Input type="number" step="0.01" value={form.amount} onChange={(e) => setForm({ ...form, amount: e.target.value })} placeholder="Amount" className="bg-muted/30 border-border font-mono" required />
+              <Input type="number" step="0.01" value={form.amount} onChange={(e) => setForm({ ...form, amount: e.target.value })} placeholder="Amount" className="bg-muted/30 border-border font-mono min-h-[44px]" required />
               <select value={form.type} onChange={(e) => setForm({ ...form, type: e.target.value })}
-                className="h-9 rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground">
+                className="h-9 min-h-[44px] rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground">
                 <option value="expense">Expense</option>
                 <option value="income">Income</option>
                 <option value="transfer">Transfer</option>
               </select>
             </div>
-            <Input type="date" value={form.date} onChange={(e) => setForm({ ...form, date: e.target.value })} className="bg-muted/30 border-border" required />
+            <Input type="date" value={form.date} onChange={(e) => setForm({ ...form, date: e.target.value })} className="bg-muted/30 border-border min-h-[44px]" required />
             <DialogFooter>
-              <button type="submit" disabled={saving} className="ovi-button w-full">{saving ? "Saving…" : "Add Transaction"}</button>
+              <button type="submit" disabled={saving} className="ovi-button w-full min-h-[44px]">{saving ? "Saving…" : "Add Transaction"}</button>
             </DialogFooter>
           </form>
         </DialogContent>
@@ -493,7 +493,7 @@ function AIWidget() {
           <div className="flex items-center gap-0.5 bg-muted/30 border border-border rounded p-0.5">
               {(["auto", "local", "cloud"] as AIMode[]).map((m) => (
                 <button key={m} onClick={() => setMode(m)}
-                  className={`px-2 py-1.5 md:px-2 md:py-0.5 rounded text-[10px] font-medium transition-colors ${mode === m ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>
+                  className={`px-2 py-1.5 md:px-2 md:py-0.5 min-h-[44px] min-w-[44px] rounded text-[10px] font-medium transition-colors ${mode === m ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>
                   {m === "auto" ? "🤖 Auto" : m === "local" ? "🔒 Local" : "☁️ Cloud"}
                 </button>
               ))}
@@ -533,7 +533,7 @@ function AIWidget() {
               <p className="text-xs text-muted-foreground text-center mb-4">Suggested queries</p>
               {SUGGESTIONS.map((s) => (
                 <button key={s} onClick={() => setInput(s)}
-                  className="w-full text-left text-xs px-3 py-2.5 md:py-2 rounded-lg bg-muted/20 border border-border text-muted-foreground hover:text-foreground hover:border-primary/40 transition-all">
+                  className="w-full text-left text-xs px-3 py-2.5 md:py-2 min-h-[44px] rounded-lg bg-muted/20 border border-border text-muted-foreground hover:text-foreground hover:border-primary/40 transition-all">
                   {s}
                 </button>
               ))}
@@ -585,9 +585,9 @@ function AIWidget() {
               onKeyDown={(e) => { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendMessage(); } }}
               placeholder={localOk || cloudOk ? "Ask anything about your portfolio…" : "Configure Local LLM or Cloud AI to start…"}
               disabled={(!localOk && !cloudOk) || loading}
-              className="bg-muted/30 border-border text-sm"
+              className="bg-muted/30 border-border text-sm min-h-[44px]"
             />
-            <Button onClick={sendMessage} disabled={(!localOk && !cloudOk) || loading || !input.trim()} size="icon" className="bg-primary text-primary-foreground flex-shrink-0 h-10 w-10 md:h-9 md:w-9">
+            <Button onClick={sendMessage} disabled={(!localOk && !cloudOk) || loading || !input.trim()} size="icon" className="bg-primary text-primary-foreground flex-shrink-0 h-10 w-10 md:h-9 md:w-9 min-h-[44px] min-w-[44px]">
               {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
             </Button>
           </div>
@@ -677,7 +677,7 @@ const InsightsWidget = memo(function InsightsWidget() {
               <button
                 key={i}
                 onClick={() => setExpanded(expanded === i ? null : i)}
-                className={`text-left rounded-xl border p-3 transition-all hover:border-primary/30 ${severityColor[ins.severity]}`}
+                className={`text-left rounded-xl border p-3 min-h-[44px] transition-all hover:border-primary/30 ${severityColor[ins.severity]}`}
               >
                 <div className="flex items-start gap-2 mb-1">
                   <div className={`w-1.5 h-1.5 rounded-full mt-1.5 flex-shrink-0 ${severityDot[ins.severity]}`} />
@@ -688,7 +688,7 @@ const InsightsWidget = memo(function InsightsWidget() {
                     <p className="text-[11px] text-muted-foreground leading-relaxed">{ins.detail}</p>
                     <button
                       onClick={(e) => { e.stopPropagation(); handleAction(ins.action); }}
-                      className="text-[11px] text-primary hover:underline font-medium"
+                      className="text-[11px] text-primary hover:underline font-medium inline-flex items-center min-h-[44px] min-w-[44px]"
                     >
                       {ins.action} →
                     </button>
@@ -727,7 +727,7 @@ const CustomizePanel = memo(function CustomizePanel({ visible, onClose, activeWi
             const Icon = meta.icon;
             return (
               <button key={id} onClick={() => onToggle(id)}
-                className={`w-full flex items-center gap-3 p-3 md:p-2.5 rounded-lg border transition-all text-left ${active ? "bg-primary/10 border-primary/30" : "bg-muted/20 border-border hover:border-primary/20"}`}>
+                className={`w-full flex items-center gap-3 p-3 md:p-2.5 min-h-[44px] rounded-lg border transition-all text-left ${active ? "bg-primary/10 border-primary/30" : "bg-muted/20 border-border hover:border-primary/20"}`}>
                 <div className={`w-8 h-8 rounded-lg flex items-center justify-center ${active ? "bg-primary/20" : "bg-muted/40"}`}>
                   <Icon className={`w-4 h-4 ${active ? "text-primary" : "text-muted-foreground"}`} />
                 </div>
@@ -803,7 +803,7 @@ export default function Dashboard() {
             {activeWidgets.length} widgets · {cur} display · {entities?.length ?? 0} entities
           </p>
         </div>
-        <button onClick={() => setCustomizing(true)} className="ovi-button gap-2 flex-shrink-0">
+        <button onClick={() => setCustomizing(true)} className="ovi-button gap-2 flex-shrink-0 min-h-[44px] min-w-[44px]">
           <Settings2 className="w-4 h-4" /> <span className="hidden sm:inline">Customize</span>
         </button>
       </div>

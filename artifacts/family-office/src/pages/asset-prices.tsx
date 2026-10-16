@@ -228,7 +228,7 @@ export default function AssetPrices() {
                 <CardTitle className="text-sm flex items-center gap-2">
                   <TrendingUp className="w-4 h-4 text-primary" /> Popular Equities
                 </CardTitle>
-                <Button variant="ghost" size="sm" className="h-7 text-xs gap-1" onClick={() => fetchPopularEquities()}>
+                <Button variant="ghost" size="sm" className="h-7 min-h-[44px] text-xs gap-1" onClick={() => fetchPopularEquities()}>
                   <RefreshCw className="w-3 h-3" /> Refresh
                 </Button>
               </div>
@@ -325,7 +325,7 @@ export default function AssetPrices() {
                 <CardTitle className="text-sm flex items-center gap-2">
                   <Bitcoin className="w-4 h-4 text-primary" /> Popular Cryptocurrencies
                 </CardTitle>
-                <Button variant="ghost" size="sm" className="h-7 text-xs gap-1" onClick={() => fetchPopularCrypto()}>
+                <Button variant="ghost" size="sm" className="h-7 min-h-[44px] text-xs gap-1" onClick={() => fetchPopularCrypto()}>
                   <RefreshCw className="w-3 h-3" /> Refresh
                 </Button>
               </div>

@@ -300,7 +300,7 @@ function Invoices() {
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-3">
-        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search invoices…" className="pl-8 bg-muted/30 border-border h-8 text-sm" /></div>
+        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search invoices…" className="pl-8 bg-muted/30 border-border h-8 text-sm min-h-[44px] md:min-h-8" /></div>
         <div className="flex gap-1 bg-muted/30 border border-border rounded-md p-0.5 flex-wrap">
           {["all", "draft", "sent", "paid", "overdue"].map(s => <button key={s} onClick={() => setStatusFilter(s)} className={`px-2.5 py-1 min-h-[44px] rounded text-xs capitalize transition-colors ${statusFilter === s ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:text-foreground"}`}>{s}</button>)}
         </div>
@@ -360,7 +360,7 @@ function Invoices() {
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1.5"><Label className="text-xs text-muted-foreground">Invoice Number *</Label><Input value={form.invoiceNumber} onChange={e => setForm(f => ({...f, invoiceNumber: e.target.value}))} className="bg-muted/30 border-border font-mono" required /></div>
               <div className="space-y-1.5"><Label className="text-xs text-muted-foreground">Status</Label>
-                <select value={form.status} onChange={e => setForm(f => ({...f, status: e.target.value}))} className="w-full h-9 rounded-md border border-border bg-muted/30 px-3 text-sm focus:outline-none focus:ring-1 focus:ring-primary text-foreground">
+                <select value={form.status} onChange={e => setForm(f => ({...f, status: e.target.value}))} className="w-full h-9 min-h-[44px] md:min-h-9 rounded-md border border-border bg-muted/30 px-3 text-sm focus:outline-none focus:ring-1 focus:ring-primary text-foreground">
                   {Object.entries(STATUS_CONFIG).map(([k,v]) => <option key={k} value={k}>{v.label}</option>)}
                 </select>
               </div>
@@ -390,9 +390,9 @@ function Invoices() {
                 <div className="grid grid-cols-12 gap-1 text-[10px] text-muted-foreground px-1"><span className="col-span-6">Description</span><span className="col-span-2 text-right">Qty</span><span className="col-span-3 text-right">Unit Price</span><span className="col-span-1" /></div>
                 {form.items.map((item, i) => (
                   <div key={i} className="grid grid-cols-12 gap-1 items-center">
-                    <Input value={item.description} onChange={e => setItem(i, "description", e.target.value)} placeholder="Description…" className="col-span-6 bg-muted/30 border-border h-8 text-sm" />
-                    <Input type="number" value={item.quantity} onChange={e => setItem(i, "quantity", e.target.value)} className="col-span-2 bg-muted/30 border-border h-8 text-sm font-mono text-right" />
-                    <Input type="number" value={item.unitPrice} onChange={e => setItem(i, "unitPrice", e.target.value)} placeholder="0.00" className="col-span-3 bg-muted/30 border-border h-8 text-sm font-mono text-right" />
+                    <Input value={item.description} onChange={e => setItem(i, "description", e.target.value)} placeholder="Description…" className="col-span-6 bg-muted/30 border-border h-8 text-sm min-h-[44px] md:min-h-8" />
+                    <Input type="number" value={item.quantity} onChange={e => setItem(i, "quantity", e.target.value)} className="col-span-2 bg-muted/30 border-border h-8 text-sm font-mono text-right min-h-[44px] md:min-h-8" />
+                    <Input type="number" value={item.unitPrice} onChange={e => setItem(i, "unitPrice", e.target.value)} placeholder="0.00" className="col-span-3 bg-muted/30 border-border h-8 text-sm font-mono text-right min-h-[44px] md:min-h-8" />
                     <button type="button" onClick={() => setForm(f => ({...f, items: f.items.filter((_, j) => j !== i)}))} className="col-span-1 flex items-center justify-center text-muted-foreground hover:text-destructive"><X className="w-3 h-3" /></button>
                   </div>
                 ))}
@@ -445,7 +445,7 @@ function Clients() {
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-3">
-        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search clients…" className="pl-8 bg-muted/30 border-border h-8 text-sm" /></div>
+        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search clients…" className="pl-8 bg-muted/30 border-border h-8 text-sm min-h-[44px] md:min-h-8" /></div>
         <Button onClick={openCreate} size="sm" disabled={!isOnline} className="gap-1.5 bg-primary text-primary-foreground h-8 text-xs min-h-[44px]"><Plus className="w-3.5 h-3.5" /> Add Client</Button>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -540,7 +540,7 @@ function Expenses() {
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-3">
-        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search expenses…" className="pl-8 bg-muted/30 border-border h-8 text-sm" /></div>
+        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search expenses…" className="pl-8 bg-muted/30 border-border h-8 text-sm min-h-[44px] md:min-h-8" /></div>
         <Button onClick={() => setAiOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground h-8 text-xs min-h-[44px]"><Sparkles className="w-3 h-3" /> AI</Button>
         <Button onClick={openCreate} size="sm" disabled={!isOnline} className="gap-1.5 bg-primary text-primary-foreground h-8 text-xs min-h-[44px]"><Plus className="w-3.5 h-3.5" /> Add Expense</Button>
       </div>
@@ -606,15 +606,15 @@ function Expenses() {
             <div className="space-y-1"><Label className="text-xs text-muted-foreground">Description *</Label><Input value={form.description} onChange={e => setForm(f => ({...f, description: e.target.value}))} className="bg-muted/30 border-border" required /></div>
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1"><Label className="text-xs text-muted-foreground">Category</Label>
-                <select value={form.category} onChange={e => setForm(f => ({...f, category: e.target.value}))} className="w-full h-9 rounded-md border border-border bg-muted/30 px-3 text-sm focus:outline-none focus:ring-1 focus:ring-primary text-foreground">
+                <select value={form.category} onChange={e => setForm(f => ({...f, category: e.target.value}))} className="w-full h-9 min-h-[44px] md:min-h-9 rounded-md border border-border bg-muted/30 px-3 text-sm focus:outline-none focus:ring-1 focus:ring-primary text-foreground">
                   {EXPENSE_CATS.map(c => <option key={c} value={c}>{catLabel(c)}</option>)}
                 </select>
               </div>
               <div className="space-y-1"><Label className="text-xs text-muted-foreground">Supplier</Label><Input value={form.supplier} onChange={e => setForm(f => ({...f, supplier: e.target.value}))} className="bg-muted/30 border-border" /></div>
             </div>
             <div className="flex gap-4">
-              <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer"><input type="checkbox" checked={form.taxDeductible} onChange={e => setForm(f => ({...f, taxDeductible: e.target.checked}))} className="accent-primary" />Tax deductible</label>
-              <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer"><input type="checkbox" checked={form.gstIncluded} onChange={e => setForm(f => ({...f, gstIncluded: e.target.checked}))} className="accent-primary" />GST included</label>
+              <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer min-h-[44px] md:min-h-0"><input type="checkbox" checked={form.taxDeductible} onChange={e => setForm(f => ({...f, taxDeductible: e.target.checked}))} className="accent-primary" />Tax deductible</label>
+              <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer min-h-[44px] md:min-h-0"><input type="checkbox" checked={form.gstIncluded} onChange={e => setForm(f => ({...f, gstIncluded: e.target.checked}))} className="accent-primary" />GST included</label>
             </div>
             <DialogFooter>
               <Button type="button" variant="ghost" onClick={() => setOpen(false)} className="text-muted-foreground min-h-[44px]">Cancel</Button>
@@ -660,7 +660,7 @@ function TimeTracker() {
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-3">
-        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search entries…" className="pl-8 bg-muted/30 border-border h-8 text-sm" /></div>
+        <div className="relative flex-1"><Search className="absolute left-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-muted-foreground" /><Input value={search} onChange={e => setSearch(e.target.value)} placeholder="Search entries…" className="pl-8 bg-muted/30 border-border h-8 text-sm min-h-[44px] md:min-h-8" /></div>
         <Button onClick={openCreate} size="sm" disabled={!isOnline} className="gap-1.5 bg-primary text-primary-foreground h-8 text-xs min-h-[44px]"><Plus className="w-3.5 h-3.5" /> Log Time</Button>
       </div>
 
@@ -719,7 +719,7 @@ function TimeTracker() {
             </div>
             <div className="grid grid-cols-2 gap-3">
               <div className="space-y-1"><Label className="text-xs text-muted-foreground">Hourly Rate ($)</Label><Input type="number" step="0.01" value={form.hourlyRate} onChange={e => setForm(f => ({...f, hourlyRate: e.target.value}))} placeholder="0.00" className="bg-muted/30 border-border font-mono" /></div>
-              <div className="flex items-end pb-1"><label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer"><input type="checkbox" checked={form.billable} onChange={e => setForm(f => ({...f, billable: e.target.checked}))} className="accent-primary" />Billable</label></div>
+              <div className="flex items-end pb-1"><label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer min-h-[44px] md:min-h-0"><input type="checkbox" checked={form.billable} onChange={e => setForm(f => ({...f, billable: e.target.checked}))} className="accent-primary" />Billable</label></div>
             </div>
             <DialogFooter>
               <Button type="button" variant="ghost" onClick={() => setOpen(false)} className="text-muted-foreground min-h-[44px]">Cancel</Button>

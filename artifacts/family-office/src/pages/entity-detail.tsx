@@ -53,7 +53,7 @@ export default function EntityDetail() {
   return (
     <div className="space-y-6 pb-8">
       <div>
-        <Link href="/entities" className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors mb-4 w-fit">
+        <Link href="/entities" className="flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors mb-4 w-fit min-h-[44px]">
           <ArrowLeft className="w-4 h-4" /> Back to Entities
         </Link>
         <div className="flex items-center gap-4">

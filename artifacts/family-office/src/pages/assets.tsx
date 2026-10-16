@@ -314,7 +314,7 @@ function PriceRefreshSheet({
             <div className="space-y-3">
               <div className="flex items-center justify-between">
                 <h3 className="text-sm font-semibold text-foreground">Crypto / Digital Assets</h3>
-                <Button size="sm" variant="outline" onClick={fetchCryptoPrices} disabled={loadingCrypto} className="gap-1.5 text-xs h-8 min-w-[80px] border-border">
+                <Button size="sm" variant="outline" onClick={fetchCryptoPrices} disabled={loadingCrypto} className="gap-1.5 text-xs h-8 min-h-[44px] md:min-h-8 min-w-[80px] border-border">
                           {loadingCrypto ? <Loader2 className="w-4 h-4 animate-spin" /> : <RefreshCw className="w-4 h-4" />}
                           {loadingCrypto ? "Fetching…" : "Fetch All"}
                         </Button>
@@ -334,7 +334,7 @@ function PriceRefreshSheet({
                         placeholder="e.g. bitcoin"
                         value={coinIds[asset.id] ?? ""}
                         onChange={(e) => setCoinIds((prev) => ({ ...prev, [asset.id]: e.target.value.toLowerCase().trim() }))}
-                        className="w-32 h-8 text-xs bg-muted/30 border-border font-mono"
+                        className="w-32 h-8 min-h-[44px] md:min-h-9 text-xs bg-muted/30 border-border font-mono"
                       />
                       {p && (
                         <div className="text-right shrink-0">
@@ -370,9 +370,9 @@ function PriceRefreshSheet({
                         placeholder="Ticker"
                         value={tickers[asset.id] ?? ""}
                         onChange={(e) => setTickers((prev) => ({ ...prev, [asset.id]: e.target.value.toUpperCase() }))}
-                        className="w-24 h-7 text-xs bg-muted/30 border-border font-mono"
+                        className="w-24 h-7 min-h-[44px] md:min-h-9 text-xs bg-muted/30 border-border font-mono"
                       />
-          <Button size="sm" variant="outline" onClick={() => fetchEquityPrice(asset.id)} disabled={loading || !tickers[asset.id]?.trim()} className="h-8 text-xs border-border px-2 shrink-0 min-w-[60px]">
+                      <Button size="sm" variant="outline" onClick={() => fetchEquityPrice(asset.id)} disabled={loading || !tickers[asset.id]?.trim()} className="h-8 min-h-[44px] md:min-h-8 text-xs border-border px-2 shrink-0 min-w-[60px]">
                         {loading ? <Loader2 className="w-4 h-4 animate-spin" /> : <RefreshCw className="w-4 h-4" />}
                       </Button>
                       {p && (
@@ -519,10 +519,10 @@ export default function Assets() {
     }},
     { key: 'actions', header: '', hideOnMobile: true, render: (a) => (
       <div className="flex items-center gap-1">
-        <button onClick={(e) => { e.stopPropagation(); openEdit(a); }} className="text-muted-foreground hover:text-foreground p-2.5">
+        <button onClick={(e) => { e.stopPropagation(); openEdit(a); }} className="text-muted-foreground hover:text-foreground p-2.5 min-h-[44px] min-w-[44px] flex items-center justify-center" aria-label={`Edit ${a.name}`}>
           <Pencil className="w-4 h-4" />
         </button>
-        <button onClick={(e) => { e.stopPropagation(); handleDelete(a.id); }} className="text-muted-foreground hover:text-destructive p-2.5">
+        <button onClick={(e) => { e.stopPropagation(); handleDelete(a.id); }} className="text-muted-foreground hover:text-destructive p-2.5 min-h-[44px] min-w-[44px] flex items-center justify-center" aria-label={`Delete ${a.name}`}>
           <Trash2 className="w-4 h-4" />
         </button>
       </div>
@@ -549,16 +549,16 @@ export default function Assets() {
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <Button onClick={() => setPriceRefreshOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground hover:text-foreground text-xs h-9 min-w-[80px]">
+          <Button onClick={() => setPriceRefreshOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground hover:text-foreground text-xs h-9 min-h-[44px] md:min-h-8 min-w-[80px]">
             <RefreshCw className="w-4 h-4" /> <span className="hidden sm:inline">Market Prices</span><span className="sm:hidden">Prices</span>
           </Button>
-          <Button onClick={() => setRebalanceOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground hover:text-foreground text-xs h-9 min-w-[80px]">
+          <Button onClick={() => setRebalanceOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground hover:text-foreground text-xs h-9 min-h-[44px] md:min-h-8 min-w-[80px]">
             <Scale className="w-4 h-4" /> Rebalance
           </Button>
-          <Button onClick={() => setAiOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground hover:text-foreground text-xs h-9 min-w-[80px]">
+          <Button onClick={() => setAiOpen(true)} variant="outline" size="sm" className="gap-1.5 border-border text-muted-foreground hover:text-foreground text-xs h-9 min-h-[44px] md:min-h-8 min-w-[80px]">
             <Sparkles className="w-4 h-4" /> AI
           </Button>
-          <Button onClick={openAdd} size="sm" disabled={!isOnline} className="gap-1.5 bg-primary text-primary-foreground hover:bg-primary/90 text-xs h-9 min-w-[80px]">
+          <Button onClick={openAdd} size="sm" disabled={!isOnline} className="gap-1.5 bg-primary text-primary-foreground hover:bg-primary/90 text-xs h-9 min-h-[44px] md:min-h-8 min-w-[80px]">
             <Plus className="w-4 h-4" /> <span className="hidden sm:inline">New Asset</span><span className="sm:hidden">Add</span>
           </Button>
         </div>
@@ -652,10 +652,10 @@ export default function Assets() {
               <Input value={form.notes} onChange={(e) => setForm({ ...form, notes: e.target.value })} placeholder="Optional notes" className="bg-muted/30 border-border" />
             </div>
             <DialogFooter className="mt-6">
-              <Button type="button" variant="ghost" onClick={() => { setOpen(false); setForm(emptyForm); setEditId(null); }} className="text-muted-foreground h-9 px-4">
+              <Button type="button" variant="ghost" onClick={() => { setOpen(false); setForm(emptyForm); setEditId(null); }} className="text-muted-foreground h-9 min-h-[44px] px-4">
                 Cancel
               </Button>
-              <Button type="submit" disabled={saving || !isOnline} className="bg-primary text-primary-foreground hover:bg-primary/90 h-9 px-4">
+              <Button type="submit" disabled={saving || !isOnline} className="bg-primary text-primary-foreground hover:bg-primary/90 h-9 min-h-[44px] px-4">
                 {saving ? "Saving…" : editId ? "Save Changes" : "Add Asset"}
               </Button>
             </DialogFooter>

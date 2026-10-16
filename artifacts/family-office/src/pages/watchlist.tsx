@@ -233,7 +233,7 @@ export default function Watchlist() {
               <div className="grid grid-cols-2 gap-3">
                 <div>
                   <Label className="text-xs text-muted-foreground mb-1 block">Symbol *</Label>
-                  <Input value={form.symbol} onChange={e => setForm(f => ({ ...f, symbol: e.target.value.toUpperCase() }))} placeholder="AAPL" className="h-9" />
+                  <Input value={form.symbol} onChange={e => setForm(f => ({ ...f, symbol: e.target.value.toUpperCase() }))} placeholder="AAPL" className="h-9 min-h-[44px]" />
                 </div>
                 <div>
                   <Label className="text-xs text-muted-foreground mb-1 block">Type</Label>
@@ -248,12 +248,12 @@ export default function Watchlist() {
               </div>
               <div>
                 <Label className="text-xs text-muted-foreground mb-1 block">Name *</Label>
-                <Input value={form.name} onChange={e => setForm(f => ({ ...f, name: e.target.value }))} placeholder="Apple Inc." className="h-9" />
+                <Input value={form.name} onChange={e => setForm(f => ({ ...f, name: e.target.value }))} placeholder="Apple Inc." className="h-9 min-h-[44px]" />
               </div>
               {form.type !== "crypto" && (
                 <div>
                   <Label className="text-xs text-muted-foreground mb-1 block">Exchange</Label>
-                  <Input value={form.exchange} onChange={e => setForm(f => ({ ...f, exchange: e.target.value }))} placeholder="NASDAQ" className="h-9" />
+                  <Input value={form.exchange} onChange={e => setForm(f => ({ ...f, exchange: e.target.value }))} placeholder="NASDAQ" className="h-9 min-h-[44px]" />
                 </div>
               )}
               <div className="flex gap-2 justify-end pt-2">

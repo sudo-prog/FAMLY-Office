@@ -259,16 +259,16 @@ function ResearchPanel() {
       )}
 
       {/* Input row */}
-      <div className={`flex gap-3 ${!noReport ? "border-b border-border pb-5" : ""}`}>
+      <div className={`flex flex-wrap gap-3 ${!noReport ? "border-b border-border pb-5" : ""}`}>
         <Input ref={inputRef} value={query} onChange={e => setQuery(e.target.value)}
           onKeyDown={e => { if (e.key === "Enter" && !isRunning) start(); }}
           placeholder="What would you like to research? e.g. Australian real estate market outlook 2026…"
            className="flex-1 bg-muted/30 border-border text-sm h-11 md:h-10" disabled={isRunning} />
         {isRunning
-          ? <Button onClick={stop} variant="outline" className="gap-1.5 border-destructive/60 text-destructive hover:bg-destructive/10 h-10 shrink-0"><StopCircle className="w-4 h-4" /> Stop</Button>
-          : <Button onClick={start} disabled={!query.trim()} className="bg-primary text-primary-foreground hover:bg-primary/90 gap-1.5 h-10 shrink-0"><Sparkles className="w-4 h-4" /> Research</Button>
+          ? <Button onClick={stop} variant="outline" className="gap-1.5 border-destructive/60 text-destructive hover:bg-destructive/10 h-10 min-h-[44px] md:min-h-0 shrink-0"><StopCircle className="w-4 h-4" /> Stop</Button>
+          : <Button onClick={start} disabled={!query.trim()} className="bg-primary text-primary-foreground hover:bg-primary/90 gap-1.5 h-10 min-h-[44px] md:min-h-0 shrink-0"><Sparkles className="w-4 h-4" /> Research</Button>
         }
-        {isDone && <Button onClick={() => { reset(); setSavedId(null); }} variant="outline" className="border-border text-muted-foreground h-10 shrink-0">New</Button>}
+        {isDone && <Button onClick={() => { reset(); setSavedId(null); }} variant="outline" className="border-border text-muted-foreground h-10 min-h-[44px] md:min-h-0 shrink-0">New</Button>}
       </div>
 
       {/* Quick chips + options when idle/empty */}
@@ -711,7 +711,7 @@ function GitHubPanel({ onSendToBuilder }: { onSendToBuilder: (desc: string) => v
           <input value={repoUrl} onChange={e => setRepoUrl(e.target.value)}
             onKeyDown={e => { if (e.key === "Enter" && !isRunning) handleAnalyse(); }}
             placeholder="https://github.com/owner/repo"
-            className="w-full h-10 pl-9 pr-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary font-mono"
+            className="w-full h-11 md:h-10 pl-9 pr-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary font-mono"
             disabled={isRunning} />
         </div>
         {isRunning
@@ -965,7 +965,7 @@ function BusinessPlanPanel() {
         ? <textarea value={(form as any)[k]} onChange={e => set(k, e.target.value)} placeholder={placeholder} rows={2}
             className="w-full px-3 py-2 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary resize-none" />
         : <input value={(form as any)[k]} onChange={e => set(k, e.target.value)} placeholder={placeholder}
-            className="w-full h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary" />
+            className="w-full h-11 md:h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary" />
       }
     </div>
   );
@@ -994,7 +994,7 @@ function BusinessPlanPanel() {
           {isDone && !savedId && (
             <>
               <input value={saveTitle} onChange={e => setSaveTitle(e.target.value)} placeholder="Report title…"
-                className="h-7 w-40 px-2 text-xs rounded-md border border-border bg-muted/30 text-foreground placeholder:text-muted-foreground/50 focus:outline-none" />
+                className="h-11 md:h-7 w-40 px-2 text-xs rounded-md border border-border bg-muted/30 text-foreground placeholder:text-muted-foreground/50 focus:outline-none" />
               <button onClick={handleSave} disabled={saving}
                 className="flex items-center gap-1 h-7 px-2.5 text-xs rounded-md border border-border text-muted-foreground hover:text-foreground transition-colors disabled:opacity-50">
                 <Save className="w-3 h-3" />{saving ? "Saving…" : "Save"}
@@ -1231,7 +1231,7 @@ function GrantPanel() {
         {isDone && !savedId && (
           <>
             <input value={saveTitle} onChange={e => setSaveTitle(e.target.value)} placeholder="Report title…"
-              className="h-7 w-40 px-2 text-xs rounded-md border border-border bg-muted/30 text-foreground placeholder:text-muted-foreground/50 focus:outline-none" />
+              className="h-11 md:h-7 w-40 px-2 text-xs rounded-md border border-border bg-muted/30 text-foreground placeholder:text-muted-foreground/50 focus:outline-none" />
             <button onClick={handleSave} disabled={saving}
               className="flex items-center gap-1 h-7 px-2.5 text-xs rounded-md border border-border text-muted-foreground hover:text-foreground transition-colors disabled:opacity-50">
               <Save className="w-3 h-3" />{saving ? "Saving…" : "Save"}
@@ -1296,7 +1296,7 @@ function GrantPanel() {
           <p className="text-xs text-muted-foreground mb-3">Found a grant you want to apply for? Enter the grant name and your business details to generate a full, submission-ready proposal.</p>
           <div className="flex gap-2">
             <input placeholder="Grant name (e.g. R&D Tax Incentive, Austrade EMDG…)"
-              className="flex-1 h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary"
+              className="flex-1 h-11 md:h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary"
               onKeyDown={e => { if (e.key === "Enter") { const v = (e.target as HTMLInputElement).value; if (v.trim()) { setSelectedGrant({ name: v.trim() }); setGrantStep("proposal"); reset(); } } }}
               onChange={e => setSelectedGrant(g => g ? { ...g, name: e.target.value } : { name: e.target.value })} />
             <button onClick={() => { if (selectedGrant?.name) { setGrantStep("proposal"); reset(); } }}
@@ -1322,7 +1322,7 @@ function GrantPanel() {
             <div>
               <label className="block text-xs font-medium text-muted-foreground mb-1">Grant Name *</label>
               <input value={selectedGrant?.name ?? ""} onChange={e => setSelectedGrant(g => ({ ...g, name: e.target.value }))}
-                className="w-full h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary" />
+                className="w-full h-11 md:h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary" />
             </div>
             <div>
               <label className="block text-xs font-medium text-muted-foreground mb-1">Grant Organisation</label>
@@ -1435,7 +1435,7 @@ function GrantPanel() {
           <label className="block text-xs font-medium text-muted-foreground mb-1">R&D / Innovation Focus (optional)</label>
           <input value={form.researchFocus} onChange={e => setF("researchFocus", e.target.value)}
             placeholder="e.g. AI-powered diagnostics, sustainable packaging, export market expansion to Asia"
-            className="w-full h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary" />
+            className="w-full h-11 md:h-9 px-3 rounded-lg border border-border bg-muted/30 text-sm text-foreground placeholder:text-muted-foreground/50 focus:outline-none focus:ring-1 focus:ring-primary" />
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 p-3 rounded-lg border border-border bg-muted/10">

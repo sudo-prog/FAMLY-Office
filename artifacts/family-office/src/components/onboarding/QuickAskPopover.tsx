@@ -135,7 +135,7 @@ export function QuickAskPopover({ open, onClose, onReplayTour }: QuickAskPopover
 
     try {
       const result = await streamChat(
-        import.meta.env.VITE_AI_PROXY_URL || 'http://localhost:4000/api/ai/chat',
+        import.meta.env.VITE_AI_PROXY_URL || '/api/ai/chat',
         "gemini-3.5-flash",
         messages.map(m => ({ role: m.role, content: m.content })),
         text,

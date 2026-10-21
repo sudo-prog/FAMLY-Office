@@ -1,7 +1,40 @@
 // gate-interactive.mjs — opens the AI panel + sidebar drawer per route and re-scans for overflow
 // MOBILE-UI-STANDARD at 390x844 on the LIVE prod URL.
+//
+// GATE INTEGRITY (2026-10-22): this harness went DEAD on 2026-10-22 — playwright@1.61.1
+// pins chromium build 1228, which was not in ~/.cache/ms-playwright (only 1234/1243 were),
+// so chromium.launch() threw "Executable doesn't exist" and the run produced NO output at all
+// (easy to mistake for a hung or silent PASS). Fix: if the pinned build is missing, fall back to
+// the newest cached build; if none is cached, auto-download the pinned one. Never silently pass.
 import { chromium } from 'playwright';
 import fs from 'fs';
+import path from 'path';
+import { execFileSync } from 'node:child_process';
+
+function resolveLaunch() {
+  const defaultPath = chromium.executablePath();
+  if (process.env.CHROMIUM_PATH) return { executablePath: process.env.CHROMIUM_PATH };
+  if (fs.existsSync(defaultPath)) return { executablePath: defaultPath };
+  const cache = path.join(process.env.HOME || '', '.cache', 'ms-playwright');
+  let fallback = null;
+  try {
+    const dirs = fs.readdirSync(cache).filter(d => /^chromium-\d+$/.test(d)).sort().reverse();
+    for (const d of dirs) {
+      for (const rel of ['chrome-linux64/chrome', 'chrome-linux/chrome']) {
+        const p = path.join(cache, d, rel);
+        if (fs.existsSync(p)) { fallback = p; break; }
+      }
+      if (fallback) break;
+    }
+  } catch {}
+  if (fallback) {
+    console.log(`[gate] pinned chromium missing; falling back to cached ${fallback}`);
+    return { executablePath: fallback };
+  }
+  console.log('[gate] no cached chromium; downloading pinned build ...');
+  try { execFileSync(process.execPath, ['node_modules/playwright/cli.js', 'install', 'chromium'], { stdio: 'inherit' }); } catch {}
+  return { executablePath: chromium.executablePath() };
+}
 
 const BASE = (process.env.TARGET_URL || 'https://family-office-superpowerstudio.vercel.app').replace(/\/$/, '');
 const VW = 390, PIN = process.env.PIN || '123456';
@@ -15,7 +48,7 @@ const ROUTES = [
   '/admin/ocr', '/admin/users', '/report/export-pdf', '/settings'
 ];
 
-const browser = await chromium.launch({ headless: true });
+const browser = await chromium.launch({ headless: true, ...resolveLaunch() });
 const u = await browser.newContext({ viewport: { width: VW, height: 844 }, hasTouch: true, isMobile: true });
 const up = await u.newPage();
 await up.goto(BASE, { waitUntil: 'domcontentloaded' }).catch(() => {});

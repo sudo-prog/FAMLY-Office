@@ -160,7 +160,7 @@ export default function Entities() {
               <div className="space-y-1.5">
                 <Label className="text-sm text-muted-foreground">Type *</Label>
                 <select value={form.type} onChange={(e) => setForm({ ...form, type: e.target.value })}
-                  className="w-full h-9 rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
+                  className="w-full h-9 min-h-[44px] rounded-md border border-border bg-muted/30 px-3 text-sm text-foreground focus:outline-none focus:ring-1 focus:ring-primary">
                   {ENTITY_TYPES.map((t) => <option key={t} value={t}>{formatType(t)}</option>)}
                 </select>
               </div>

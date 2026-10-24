@@ -465,14 +465,14 @@ export default function Vault() {
 
   return (
     <div className="space-y-6 pb-8">
-      <div className="flex items-start justify-between">
-        <div>
+      <div className="flex items-start justify-between gap-3 flex-wrap">
+        <div className="min-w-0">
           <h1 className="text-3xl font-serif text-foreground mb-1">Document Vault</h1>
           <p className="text-muted-foreground text-sm">
             {documents?.length ?? 0} documents · {folderNames.length} folders · AES-256 encrypted
           </p>
         </div>
-        <div className="flex gap-2">
+        <div className="flex gap-2 flex-wrap">
           <Button onClick={() => { setSelectMode((s) => { if (s) clearSelection(); return !s; }); }}
             variant="outline"
             className={`gap-2 border-border text-sm ${selectMode ? "border-primary text-primary" : "text-muted-foreground hover:text-foreground"}`}>
@@ -484,8 +484,8 @@ export default function Vault() {
         </div>
       </div>
 
-      <div className="flex gap-3">
-        <div className="relative flex-1">
+      <div className="flex gap-3 flex-wrap">
+        <div className="relative flex-1 min-w-[180px]">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
           <Input placeholder="Search by title, description…" value={search} onChange={(e) => setSearch(e.target.value)} className="pl-9 bg-muted/30 border-border" />
         </div>

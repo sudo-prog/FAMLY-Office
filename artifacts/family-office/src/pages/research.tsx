@@ -306,11 +306,11 @@ function ResearchPanel() {
                   </div>
                 </div>
           <div className="flex items-center gap-6 flex-wrap">
-                  <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer">
+                  <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer min-h-[44px]">
                     <input type="checkbox" checked={incPortfolio} onChange={e => setIncPortfolio(e.target.checked)} className="accent-primary" />
                     <Database className="w-3.5 h-3.5" /> Portfolio context
                   </label>
-                  <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer">
+                  <label className="flex items-center gap-2 text-sm text-muted-foreground cursor-pointer min-h-[44px]">
                     <input type="checkbox" checked={incWeb} onChange={e => setIncWeb(e.target.checked)} className="accent-primary" />
                     <Globe className="w-3.5 h-3.5" /> Live web search
                   </label>
@@ -322,7 +322,7 @@ function ResearchPanel() {
                       <div>
                         <p className={`font-medium mb-0.5 ${allowCloud ? "text-amber-400" : "text-muted-foreground"}`}>Cloud AI + Portfolio</p>
                         <p className="text-muted-foreground/70">By default your portfolio data stays on-device (local AI). Enable to allow cloud AI to see your portfolio for richer personalised analysis.</p>
-                        <label className="flex items-center gap-2 mt-2 cursor-pointer">
+                        <label className="flex items-center gap-2 mt-2 cursor-pointer min-h-[44px]">
                           <input type="checkbox" checked={allowCloud} onChange={e => setAllowCloud(e.target.checked)} className="accent-amber-500" />
                           <span className={allowCloud ? "text-amber-400" : "text-muted-foreground"}>I consent — use cloud AI with my portfolio data</span>
                         </label>
@@ -522,7 +522,7 @@ function ComponentBuilder({ seedDescription }: { seedDescription?: string }) {
         <div className="space-y-3">
           <textarea value={desc} onChange={e => setDesc(e.target.value)} rows={3} placeholder="e.g. A dark-themed portfolio allocation donut chart with a legend, using recharts, showing each asset class as a segment with AUD values…"
             className="w-full rounded-lg border border-border bg-muted/30 px-3 py-2 text-sm text-foreground placeholder:text-muted-foreground/40 focus:outline-none focus:ring-1 focus:ring-primary resize-none" />
-          <label className="flex items-center gap-2 text-xs text-muted-foreground cursor-pointer">
+          <label className="flex items-center gap-2 text-xs text-muted-foreground cursor-pointer min-h-[44px]">
             <input type="checkbox" checked={incPortfolio} onChange={e => setIncPortfolio(e.target.checked)} className="accent-primary" />
             Include Australian portfolio sample data
           </label>

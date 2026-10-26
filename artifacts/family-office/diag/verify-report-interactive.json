@@ -1,0 +1,218 @@
+{
+  "/": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 65,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/assets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 47,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/transactions": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 50,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/vault": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 62,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/entities": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 44,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/entities/1": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 45,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 49,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/projections": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 47,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/home-office": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 49,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/research": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 61,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/tax-report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 45,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/report/tax-year": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 45,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/entities/1/tax": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 47,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/admin/audit-log": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 46,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/notifications": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 47,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/settings/bank-feed": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 47,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/projections/cash-flow": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 44,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/targets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 44,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/report/benchmarks": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 43,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/research/watchlist": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 62,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/assets/prices": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 59,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/estate": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 44,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/white-label": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 48,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/admin/ocr": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 46,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/admin/users": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 72,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/report/export-pdf": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 50,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  },
+  "/settings": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 79,
+    "smallTaps": 0,
+    "consoleErrs": 0
+  }
+}

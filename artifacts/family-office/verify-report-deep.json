@@ -1,0 +1,1666 @@
+{
+  "/": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 55,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:☁️ Cloud": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Upload document": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close customize widgets": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Net WorthTotal portfolio value and trend": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Asset StatsHoldings count and value": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AllocationAsset allocation donut chart": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Cash FlowIncome vs expenses bars": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Recent ActivityLatest transactions": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/assets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 44,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 18,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:New AssetAdd": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/transactions": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 46,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 24,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:All": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Income": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Expense": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Transfer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/vault": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 55,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 23,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:pdf": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:contract": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:tax": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:insurance": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:View": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/entities": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 42,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/entities/1": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 36,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 41,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 19,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Tax AccountantTax positions & deductible": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Financial AdvisorPortfolio composition": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/projections": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 18,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Aggressive": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/home-office": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 41,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Expenses": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Time Tracker": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Log Time": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Edit entry": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Delete entry": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/research": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 54,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Business Plan": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Grants": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Components": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Dark-themed portfolio allocation donut c": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:KPI card grid with animated counters — r": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Net worth growth line chart over 5 years": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Bull/Base/Bear scenario comparison table": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/tax-report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 38,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 15,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:7": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report/tax-year": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 38,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/entities/1/tax": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 40,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 15,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/admin/audit-log": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 37,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 15,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:7": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/notifications": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/settings/bank-feed": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 38,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/projections/cash-flow": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 36,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/targets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 36,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 15,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:7": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report/benchmarks": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 43,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 15,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:7": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/research/watchlist": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 53,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 29,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:GOOGL": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AMZN": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:BTC": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:ETH": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SOL": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:CBA.AX": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:BHP.AX": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SPY": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/assets/prices": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 52,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 29,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:7": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:MSFT": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:GOOGL": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AMZN": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:TSLA": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:NVDA": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:META": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/estate": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 36,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/white-label": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 13,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/admin/ocr": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 15,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/admin/users": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 55,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 17,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Remove": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report/export-pdf": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 41,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 21,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Portfolio BriefPortfolio composition wit": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Legal Counsel BriefingAsset structure an": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Estate Planning SummaryComprehensive est": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/settings": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 46,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:1": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:2": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:3": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:4": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:5": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:GBP": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:CAD": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SGD": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Reset": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Cardstock": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Ink & Foil": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Foil Bronze": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Foil Slate": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  }
+}

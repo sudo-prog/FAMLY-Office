@@ -163,7 +163,8 @@ export default function Report() {
             {recentTx.length > 0 && (
               <div className="mb-8">
                 <h2 className="text-sm font-semibold text-muted-foreground uppercase tracking-wider mb-4">Recent Transactions</h2>
-                <table className="w-full text-sm">
+                <div className="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0">
+                <table className="w-full text-sm min-w-[360px]">
                   <thead><tr className="border-b border-border"><th className="text-left py-2 text-muted-foreground font-medium">Date</th><th className="text-left py-2 text-muted-foreground font-medium">Description</th><th className="text-left py-2 text-muted-foreground font-medium">Type</th><th className="text-right py-2 text-muted-foreground font-medium">Amount</th></tr></thead>
                   <tbody>
                     {recentTx.map((t) => (
@@ -176,6 +177,7 @@ export default function Report() {
                     ))}
                   </tbody>
                 </table>
+                </div>
               </div>
             )}
           </>

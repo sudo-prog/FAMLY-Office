@@ -141,7 +141,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:New AssetAdd": {
+      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -652,7 +652,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Business Plan": {
+      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -697,7 +697,7 @@
     "smallTaps": 0,
     "smallTapList": [],
     "consoleErrs": 0,
-    "surfacesOpened": 15,
+    "surfacesOpened": 13,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
@@ -730,11 +730,6 @@
         "smallTaps": 0
       },
       "btn:6": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -848,7 +843,7 @@
     "smallTaps": 0,
     "smallTapList": [],
     "consoleErrs": 0,
-    "surfacesOpened": 15,
+    "surfacesOpened": 13,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
@@ -881,11 +876,6 @@
         "smallTaps": 0
       },
       "btn:6": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1041,7 +1031,7 @@
     "smallTaps": 0,
     "smallTapList": [],
     "consoleErrs": 0,
-    "surfacesOpened": 15,
+    "surfacesOpened": 13,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
@@ -1074,11 +1064,6 @@
         "smallTaps": 0
       },
       "btn:6": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1093,7 +1078,7 @@
     "smallTaps": 0,
     "smallTapList": [],
     "consoleErrs": 0,
-    "surfacesOpened": 15,
+    "surfacesOpened": 13,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
@@ -1126,11 +1111,6 @@
         "smallTaps": 0
       },
       "btn:6": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1269,7 +1249,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:7": {
+      "btn:AAPL": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1445,7 +1425,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0

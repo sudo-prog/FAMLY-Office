@@ -83,7 +83,9 @@ const scan = async (page) => page.evaluate((vw) => {
   // absolute row could sit at right=900 and still read realOff===0. Diagnosed 2026-10-26 with
   // diag-gate-blindspots.mjs. Elements inside a horizontally scrollable ancestor are exempt.
   const walk = (el) => {
-    const cs = getComputedStyle(el);
+    if (!(el instanceof Element)) return;
+    let cs;
+    try { cs = getComputedStyle(el); } catch { return; }
     const r = el.getBoundingClientRect();
     if (r.width > 0 && r.height > 0 && el.offsetParent !== null && r.right > vw + 1 && !inScroll(el)) {
       off.push({ tag: el.tagName.toLowerCase(), cls: (el.className || '').toString().slice(0, 60), right: Math.round(r.right) });

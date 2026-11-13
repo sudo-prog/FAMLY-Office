@@ -310,7 +310,7 @@
     "smallTaps": 0,
     "smallTapList": [],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 15,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
@@ -343,6 +343,11 @@
         "smallTaps": 0
       },
       "btn:6": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:7": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1440,7 +1445,7 @@
     "smallTaps": 0,
     "smallTapList": [],
     "consoleErrs": 0,
-    "surfacesOpened": 17,
+    "surfacesOpened": 19,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
@@ -1477,7 +1482,17 @@
         "realOff": 0,
         "smallTaps": 0
       },
+      "btn:7": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
       "btn:Remove": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Take the tour": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0

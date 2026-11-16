@@ -39,8 +39,13 @@ await page.waitForTimeout(3000);
 const selBtn = page.locator('button:has-text("Select")').first();
 await selBtn.click({ timeout: 4000 }).catch(e => console.log('select click err', e.message));
 await page.waitForTimeout(800);
+// /vault root shows GROUPS, not DocCards — open one so the doc cards (and their select toggle)
+// render. Then measure by CLASS: React does not set the `onclick` attribute (it uses synthetic
+// delegation), so a `div[onclick]` selector finds nothing.
+await page.evaluate(() => { const b = [...document.querySelectorAll('button')].find(x => (x.textContent || '').trim() === 'View'); if (b) b.click(); });
+await page.waitForTimeout(1500);
 const toggle = await page.evaluate(() => {
-  const d = [...document.querySelectorAll('div[onclick]')].filter(el => (el.getAttribute('class') || '').includes('absolute top-2 left-2'));
+  const d = [...document.querySelectorAll('div')].filter(el => (el.getAttribute('class') || '').includes('absolute top-2 left-2'));
   return d.map(el => { const r = el.getBoundingClientRect(); return { cls: el.getAttribute('class'), w: Math.round(r.width), h: Math.round(r.height) }; });
 });
 console.log('VAULT thumb-select toggles:', JSON.stringify(toggle));

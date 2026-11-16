@@ -39,6 +39,15 @@ const ROUTES = [
 
 const browser = await chromium.launch({ headless: true, ...resolveLaunch() });
 const u = await browser.newContext({ viewport: { width: VW, height: 844 }, hasTouch: true, isMobile: true });
+// HARNESS FIX (2026-11-17): App.tsx keeps the unlock flag in sessionStorage ('fo-unlocked'), which
+// Playwright storageState does NOT persist. Without this init script every per-route context renders
+// the PIN lock overlay (z-50) + the onboarding tour modal (z-100) ON TOP of the real route, so the
+// gate measured a locked screen + 16 phantom overlay controls instead of the authenticated UI.
+// Set the unlock flag and mark onboarding done BEFORE app JS runs. Does NOT touch app code.
+await u.addInitScript(() => {
+  try { sessionStorage.setItem('fo-unlocked', '1'); } catch {}
+  try { localStorage.setItem('famly-onboarding-done', 'true'); } catch {}
+});
 const up = await u.newPage();
 await up.goto(BASE, { waitUntil: 'domcontentloaded' }).catch(() => {});
 await up.waitForTimeout(1500);
@@ -112,6 +121,10 @@ const scan = async (page) => page.evaluate((vw) => {
 const results = {};
 for (const route of ROUTES) {
   const ctx = await browser.newContext({ viewport: { width: VW, height: 844 }, hasTouch: true, isMobile: true, storageState: 'state.json' });
+  await ctx.addInitScript(() => {
+    try { sessionStorage.setItem('fo-unlocked', '1'); } catch {}
+    try { localStorage.setItem('famly-onboarding-done', 'true'); } catch {}
+  });
   const page = await ctx.newPage();
   const errs = [];
   page.on('console', m => { if (m.type() === 'error') errs.push(m.text()); });

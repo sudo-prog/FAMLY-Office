@@ -386,8 +386,10 @@ export default function Vault() {
         }}
         className={docCardClass(doc, selected)}
       >
+        {/* MOBILE-UI T-1 (2026-11-17): thumb-select hit area was 16x16 (gate-deep measured 16x16).
+            Box enlarged to 44x44; the icon stays top-left so the visual position is unchanged. */}
         {selectMode && (
-          <div className="absolute top-2 left-2 z-10" onClick={(e) => toggleSelect(doc.id, e)}>
+          <div className="absolute top-2 left-2 z-10 h-11 w-11" onClick={(e) => toggleSelect(doc.id, e)}>
             {selected ? <CheckSquare className="w-4 h-4 text-primary" /> : <Square className="w-4 h-4 text-muted-foreground" />}
           </div>
         )}

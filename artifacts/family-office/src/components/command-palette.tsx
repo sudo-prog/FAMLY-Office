@@ -131,7 +131,7 @@ export function CommandPalette({ open, onClose }: CommandPaletteProps) {
             onChange={e => setQuery(e.target.value)}
             onKeyDown={handleKey}
             placeholder="Search anything — pages, assets, documents, clients…"
-            className="flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-foreground/60 outline-none"
+            className="flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-foreground/60 outline-none min-h-[44px]"
           />
           <div className="flex items-center gap-1.5">
             <kbd className="text-[10px] text-muted-foreground bg-muted/60 border border-border rounded px-1.5 py-0.5 font-mono">ESC</kbd>

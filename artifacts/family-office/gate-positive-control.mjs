@@ -11,6 +11,12 @@ const BASE = (process.env.TARGET_URL || 'https://family-office-superpowerstudio.
 const VW = 390, PIN = process.env.PIN || '123456';
 const browser = await chromium.launch({ headless: true });
 const ctx = await browser.newContext({ viewport: { width: VW, height: 844 }, hasTouch: true, isMobile: true });
+// HARNESS FIX (2026-11-17): unlock flag lives in sessionStorage (not persisted by storageState).
+// Set it + mark onboarding done before app JS so the control measures the authenticated UI.
+await ctx.addInitScript(() => {
+  try { sessionStorage.setItem('fo-unlocked', '1'); } catch {}
+  try { localStorage.setItem('famly-onboarding-done', 'true'); } catch {}
+});
 const page = await ctx.newPage();
 await page.goto(BASE, { waitUntil: 'domcontentloaded' }).catch(() => {});
 await page.waitForTimeout(1500);

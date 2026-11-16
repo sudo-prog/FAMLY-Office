@@ -3,9 +3,17 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 55,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 39,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
     "surfacesOpened": 30,
     "surfaceDetail": {
@@ -19,32 +27,32 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Customize": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:🤖 Auto": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:🔒 Local": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -95,9 +103,17 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 44,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 28,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
     "surfacesOpened": 18,
     "surfaceDetail": {
@@ -111,32 +127,32 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Market PricesPrices": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Rebalance": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -146,7 +162,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -157,9 +173,17 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 46,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 30,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
     "surfacesOpened": 24,
     "surfaceDetail": {
@@ -173,32 +197,32 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Tax Summary": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:AI": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:New TransactionAdd": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -223,7 +247,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -234,43 +258,63 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 55,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 39,
+    "smallTaps": 2,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      },
+      {
+        "tag": "div",
+        "cls": "absolute top-2 left-2 z-10",
+        "w": 16,
+        "h": 16,
+        "hasHandler": true
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 23,
+    "surfacesOpened": 24,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Select": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:Add Document": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:All": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -298,7 +342,7 @@
       "btn:View": {
         "docOverflow": 0,
         "realOff": 0,
-        "smallTaps": 0
+        "smallTaps": 1
       }
     }
   },
@@ -306,43 +350,51 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 42,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 26,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 12,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:New EntityAdd": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -353,43 +405,46 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 36,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 20,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 10,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -400,43 +455,56 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 41,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 25,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 19,
+    "surfacesOpened": 20,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Print / Save PDF": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:General SummaryFull wealth overview": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:Legal CounselEntities, deeds & obligatio": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -451,7 +519,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -462,9 +530,17 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 39,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 23,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
     "surfacesOpened": 18,
     "surfaceDetail": {
@@ -478,32 +554,32 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:AI Analyze": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Conservative": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:Moderate": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -513,7 +589,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -524,9 +600,17 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 41,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 25,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
     "surfacesOpened": 30,
     "surfaceDetail": {
@@ -540,32 +624,32 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Dashboard": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Invoices": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:Clients": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -595,7 +679,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -606,9 +690,17 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 54,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 38,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
     "surfacesOpened": 30,
     "surfaceDetail": {
@@ -622,32 +714,32 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Research": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Saved Reports": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:GitHub": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -693,43 +785,66 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 38,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 22,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 18,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:CSV": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:PDF": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Replay Tour": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -740,43 +855,66 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 38,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 22,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 18,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:CSV": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:PDF": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Replay Tour": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -787,48 +925,61 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 40,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 24,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 15,
+    "surfacesOpened": 16,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Trust Distribution": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:Company Comparison": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:SMSF Tracker": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -839,43 +990,51 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 37,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 21,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 12,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:All": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -886,43 +1045,46 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 39,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 23,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 10,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:Mark all read": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -933,43 +1095,51 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 38,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 22,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 12,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Download Sample CSV": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -980,43 +1150,51 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 36,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 20,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 12,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Export CSV": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1027,43 +1205,56 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 36,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 20,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 14,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:New Target": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:Create Target": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:Cancel": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1074,43 +1265,46 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 43,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 27,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 10,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1121,43 +1315,56 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 53,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 37,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 29,
+    "surfacesOpened": 30,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Add to Watchlist": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:AAPL": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:MSFT": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1208,78 +1415,91 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 52,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 36,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 29,
+    "surfacesOpened": 30,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Equities": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:Crypto": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:Refresh": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:AAPL": {
+      "btn:BTC": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:MSFT": {
+      "btn:ETH": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:GOOGL": {
+      "btn:SOL": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:AMZN": {
+      "btn:XRP": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:TSLA": {
+      "btn:ADA": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:NVDA": {
+      "btn:DOGE": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:META": {
+      "btn:DOT": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1290,43 +1510,51 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 36,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 20,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 12,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:New Document": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1337,43 +1565,56 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 39,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 23,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 13,
+    "surfacesOpened": 14,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Add Office": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:Save Configuration": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1384,48 +1625,51 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 39,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 23,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 15,
+    "surfacesOpened": 12,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Copy": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:Take the tour": {
+      "btn:Reprocess": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1436,58 +1680,56 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 55,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 39,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 19,
+    "surfacesOpened": 20,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Add Member": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:7": {
+      "btn:Create User": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
       "btn:Remove": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:Take the tour": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1498,43 +1740,56 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 41,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 25,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
-    "surfacesOpened": 21,
+    "surfacesOpened": 22,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "ai": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:Print / Save PDF": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
+      "btn:Wealth SummaryComplete net worth stateme": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:6": {
+      "btn:Tax Position ReportIncome, expenses, and": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1554,7 +1809,7 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:Take the tour": {
+      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
@@ -1565,9 +1820,17 @@
     "docOverflow": 0,
     "realOff": 0,
     "offList": [],
-    "totalTaps": 46,
-    "smallTaps": 0,
-    "smallTapList": [],
+    "totalTaps": 30,
+    "smallTaps": 1,
+    "smallTapList": [
+      {
+        "tag": "input",
+        "cls": "flex-1 bg-transparent text-sm text-foreground placeholder:text-muted-f",
+        "w": 230,
+        "h": 20,
+        "hasHandler": false
+      }
+    ],
     "consoleErrs": 0,
     "surfacesOpened": 30,
     "surfaceDetail": {
@@ -1581,32 +1844,32 @@
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:1": {
+      "btn:Close menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:2": {
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 1
+      },
+      "btn:Open navigation menu": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:3": {
+      "btn:USD": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:4": {
+      "btn:AUD": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0
       },
-      "btn:5": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:6": {
+      "btn:EUR": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0

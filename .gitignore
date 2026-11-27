@@ -19,6 +19,7 @@ node_modules/
 
 # Transient verification artifacts / sensitive captured state (do not commit)
 state.json
+state-w320.json
 verify-report.json
 
 # Containment/trash folders (consolidation artifacts, do not push)

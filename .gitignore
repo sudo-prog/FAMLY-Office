@@ -21,6 +21,8 @@ node_modules/
 state.json
 state-w320.json
 verify-report.json
+# Scratch probe output parked under diag/scratch/ (kept on disk, not tracked)
+artifacts/family-office/diag/scratch/
 
 # Containment/trash folders (consolidation artifacts, do not push)
 _CONTAINMENT*/

@@ -1,0 +1,137 @@
+{
+  "/": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/assets": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/transactions": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/vault": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/entities": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/entities/1": {
+    "tables": 2,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/report": {
+    "tables": 3,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/projections": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/home-office": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/research": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/tax-report": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/report/tax-year": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/entities/1/tax": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/admin/audit-log": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/notifications": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/settings/bank-feed": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/projections/cash-flow": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/targets": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/report/benchmarks": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/research/watchlist": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/assets/prices": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/estate": {
+    "tables": 2,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/white-label": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/admin/ocr": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/admin/users": {
+    "tables": 1,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/report/export-pdf": {
+    "tables": 3,
+    "unreachable": 0,
+    "rows": []
+  },
+  "/settings": {
+    "tables": 0,
+    "unreachable": 0,
+    "rows": []
+  }
+}

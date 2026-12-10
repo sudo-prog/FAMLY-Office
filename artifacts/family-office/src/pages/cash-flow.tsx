@@ -218,7 +218,7 @@ export default function CashFlowForecast() {
                 <YAxis tickFormatter={(v) => fmt(v)} tick={{ fontSize: 11 }} />
                 <Tooltip formatter={(value: number) => fmt(value)} />
                 <Area type="monotone" dataKey="cumulative" name="Balance" stroke="hsl(215 60% 55%)" fill="hsl(215 60% 55%)" fillOpacity={0.2} />
-                <ReferenceLine y={startBalance} stroke="hsl(var(--border))" strokeDasharray="5 5" label={{ value: "Current", position: "right", fontSize: 10 }} />
+                <ReferenceLine y={startBalance} stroke="hsl(var(--border))" strokeDasharray="5 5" label={{ value: "Current", position: "insideRight", fontSize: 10 }} />
               </AreaChart>
             </ResponsiveContainer>
           </CardContent>

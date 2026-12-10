@@ -1,0 +1,627 @@
+{
+  "_target": "https://family-office-superpowerstudio.vercel.app",
+  "_viewport": "320x568",
+  "_routes": {
+    "/": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/assets": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/transactions": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/vault": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/entities": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/entities/1": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/report": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/projections": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/home-office": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/research": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/tax-report": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/report/tax-year": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/entities/1/tax": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/admin/audit-log": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/notifications": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/settings/bank-feed": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/projections/cash-flow": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/targets": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/report/benchmarks": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/research/watchlist": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/assets/prices": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/estate": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/white-label": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/admin/ocr": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/admin/users": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/report/export-pdf": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    },
+    "/settings": {
+      "docOverflow": 0,
+      "clippedInteractive": [],
+      "clippedAny": [
+        {
+          "tag": "span",
+          "l": 238,
+          "r": 326,
+          "w": 88,
+          "h": 88,
+          "txt": "",
+          "cls": "absolute inset-0 rounded-full bg-primary/40 animate-ping",
+          "clip": {
+            "kind": "clip",
+            "tag": "button",
+            "cls": "group relative w-11 h-11 sm:w-12 sm:h-12 rounded-full b",
+            "l": 260,
+            "r": 304
+          }
+        }
+      ],
+      "smallTaps": []
+    }
+  }
+}

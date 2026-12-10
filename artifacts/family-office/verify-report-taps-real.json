@@ -1,0 +1,137 @@
+{
+ "/": {
+  "ok": 27,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/assets": {
+  "ok": 22,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/transactions": {
+  "ok": 25,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/vault": {
+  "ok": 37,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/entities": {
+  "ok": 19,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/entities/1": {
+  "ok": 19,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/report": {
+  "ok": 23,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/projections": {
+  "ok": 29,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/home-office": {
+  "ok": 23,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/research": {
+  "ok": 35,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/tax-report": {
+  "ok": 20,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/report/tax-year": {
+  "ok": 20,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/entities/1/tax": {
+  "ok": 22,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/admin/audit-log": {
+  "ok": 19,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/notifications": {
+  "ok": 21,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/settings/bank-feed": {
+  "ok": 22,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/projections/cash-flow": {
+  "ok": 20,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/targets": {
+  "ok": 18,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/report/benchmarks": {
+  "ok": 17,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/research/watchlist": {
+  "ok": 36,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/assets/prices": {
+  "ok": 33,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/estate": {
+  "ok": 18,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/white-label": {
+  "ok": 26,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/admin/ocr": {
+  "ok": 20,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/admin/users": {
+  "ok": 22,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/report/export-pdf": {
+  "ok": 24,
+  "bad": [],
+  "consoleErrs": 0
+ },
+ "/settings": {
+  "ok": 60,
+  "bad": [],
+  "consoleErrs": 0
+ }
+}

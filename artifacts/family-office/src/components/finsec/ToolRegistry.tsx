@@ -12,7 +12,9 @@ import type { FinssecToolDef } from "@/lib/finsec";
 
 const TOOLS_KEY = "fo-finsec-tools-v1";
 const BEST_OF_WEEK_KEY = "fo-finsec-bestofweek-v1";
-const INSTALL_BASE = "/home/amnesic/Persistent/famly-office/tools";
+// Tails' persistent storage lives under the `amnesia` session user's home
+// (/home/amnesia/Persistent). Keep this in sync with scripts/install-famly.sh.
+const INSTALL_BASE = "/home/amnesia/Persistent/famly-office/tools";
 
 function readStoredTools(): FinssecToolDef[] {
   try {

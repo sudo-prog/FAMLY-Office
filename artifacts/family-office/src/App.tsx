@@ -48,6 +48,7 @@ const WhiteLabelPage = lazy(() => import("@/pages/white-label").then(m => ({ def
 const OCRPage = lazy(() => import("@/pages/ocr").then(m => ({ default: m.default })));
 const AdminUsersPage = lazy(() => import("@/pages/admin-users").then(m => ({ default: m.default })));
 const ExportPdf = lazy(() => import("@/pages/export-pdf").then(m => ({ default: m.default })));
+const Finsec = lazy(() => import("@/pages/finsec").then(m => ({ default: m.default })));
 
 const queryClient = new QueryClient();
 
@@ -106,6 +107,7 @@ function Router() {
               <Route path="/admin/ocr" component={OCRPage} />
               <Route path="/admin/users" component={AdminUsersPage} />
               <Route path="/report/export-pdf" component={ExportPdf} />
+              <Route path="/finsec" component={Finsec} />
               <Route path="/settings" component={Settings} />
               <Route component={NotFound} />
             </Switch>

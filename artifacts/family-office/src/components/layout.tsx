@@ -4,7 +4,7 @@ import {
   LayoutDashboard, Wallet, ArrowLeftRight, FileKey, Users,
   Settings as SettingsIcon, FileText, TrendingUp, Menu, X, ChevronRight,
   Briefcase, Search, Sparkles, Receipt, Shield, Bell, Target,
-  Eye, Landmark, Printer, DollarSign, Building2, BarChart3,
+  Eye, Landmark, Printer, DollarSign, Building2, BarChart3, ShieldCheck,
 } from "lucide-react";
 
 const NAV_ITEMS = [
@@ -33,6 +33,7 @@ const BUSINESS_ITEMS = [
   { href: "/report/export-pdf", label: "PDF Export", icon: Printer },
   { href: "/white-label", label: "Multi-Office", icon: Building2 },
   { href: "/admin/ocr", label: "Document OCR", icon: FileText },
+  { href: "/finsec", label: "FINSEC", icon: ShieldCheck },
 ];
 
 interface LayoutProps { children: React.ReactNode; onOpenPalette?: () => void }

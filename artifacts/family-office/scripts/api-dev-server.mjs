@@ -1,18 +1,30 @@
-// Local dev API server — wraps api/[[...path]].js handler so vite can proxy /api to it.
-// Copies the bracketed Vercel handler to a temp .mjs (Node can't import() bracketed names)
-// and provides a Vercel-compatible res shim (res.status().json() etc).
+// Local dev API server — wraps the Vercel catch-all handler in api/ so vite can
+// proxy /api to it. The handler file on disk is named "[...path].js" (single
+// bracket pair); it is copied to a temp .mjs because Node cannot import() a
+// path containing brackets directly.
+// Provides a Vercel-compatible res shim (res.status().json() etc).
 // Run: node scripts/api-dev-server.mjs  (PORT env or 4001)
 import { createServer } from "node:http";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
-import { readFileSync, writeFileSync, mkdtempSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdtempSync, existsSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
-const handlerPath = resolve(root, "api/[[...path]].js");
+// Accept either spelling of the catch-all filename so the dev server keeps
+// working if the handler is renamed.
+const handlerCandidates = [
+  resolve(root, "api/[...path].js"),
+  resolve(root, "api/[[...path]].js"),
+];
+const handlerPath = handlerCandidates.find((p) => existsSync(p));
+if (!handlerPath) {
+  console.error(`[api-dev] ERROR: no API handler found. Looked for:\n  ${handlerCandidates.join("\n  ")}`);
+  process.exit(1);
+}
 
 const tmp = mkdtempSync(join(tmpdir(), "fo-api-"));
 const tmpHandler = join(tmp, "handler.mjs");

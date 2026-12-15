@@ -69,3 +69,68 @@ Round-2 content fixes (G#1–G#7) still apply: help-button auto-dismiss + smalle
 - `vercel build` → must emit `.vercel/output` with no errors.
 - Live: `curl -I https://family-office-blush.vercel.app/api/health` → 200; nested `/api/*` → 200; deep link `/vault` → 200 (not Vercel 404).
 - Mobile gate (390×844): menu opens, no overlay trap, 0 console errors. **Plus:** `aside` computed `position` must be `fixed` (not `relative`) and `main` `top` must be `0` (regression check for the leaked-`md:relative` push-down bug). Built `dist/assets/*.css` must contain 0 `oklab`/`oklch`/`color-mix` (regression check for the color-downlevel step).
+
+---
+
+## Sovereign Family Office FINSEC OS (2026-12-16)
+
+**Full brief + corrected engineering contract: [`docs/FINSEC-Dev-Brief.md`](docs/FINSEC-Dev-Brief.md).**
+
+FINSEC is a new department inside FAMLY-Office: a 15-step privacy/exposure sweep
+("Run FINSEC"), an exposure score (0-100) with a risk band, a per-vector risk
+heatmap, an elimination timeline, HMAC-SHA256 signed report export, a 52-week
+exposure history, and a tool registry for the OPSEC/OSINT toolchain.
+
+### Architecture decision (v1)
+- The sweep engine is a **pure client-side TypeScript library** at
+  `artifacts/family-office/src/lib/finsec/` — no network calls, no telemetry.
+  Sovereignty requirement ("nothing leaves the stick") is met by construction.
+- **No FastAPI, no second frontend, no new deploy target.** The original design
+  brief assumed a Python backend; FAMLY-Office is a pnpm monorepo
+  (Express + Drizzle + Postgres locally, Vercel serverless in prod). Adding a
+  parallel Python service would double the build/deploy surface for no gain.
+- History lives in `localStorage` (`fo-finsec-history-v1`) — per-device, survives
+  on the Tails Persistent Storage.
+- "Add to Family Office Vault" reuses the existing `POST /api/documents` route.
+  No new backend route was invented.
+- Tool auto-install is **Phase 2**: a browser cannot clone a repo, and letting a
+  web page shell out to `git clone` on pasted input is a supply-chain hazard.
+  v1 ships a *validated* registry (github.com only) plus a copyable install
+  command for the Tails box.
+
+### Honesty contract (binding)
+Local steps really run against local data and may report zero findings.
+Toolchain steps (broker-audit, sanctions-pep, browser-cleanup, face-search,
+dark-web) are reported as **`skipped`** with a truthful summary — **no result is
+ever fabricated**, and the UI renders skipped steps distinctly from completed ones.
+Findings carry kinds/counts and localStorage **key names** — never secret values.
+
+### Phase gates
+| Phase | Deliverable | Gate | Status |
+|---|---|---|---|
+| 0 | Engine + UI + corrected Tails scripts + docs | engine tests pass, build exit 0, browser-verified screenshot | **done 2026-12-16** |
+| 1 | Tails ISO build | dedicated KVM host, 30+ GB disk; `rake build` (NOT `rake iso`/live-build) | blocked here — no KVM, 19 GB free |
+| 2 | Persistence + FAMLY-Office on the stick | `/home/amnesic/Persistent/famly-office`, pnpm install + build, GNOME autostart | pending |
+| 3 | Real toolchain adapters | the 5 skipped steps report `done` with real findings | pending |
+| 4 | Server-side FINSEC (optional) | `artifacts/api-server` + Postgres live, `DATABASE_URL` set | pending |
+| 5 | RED/BLUE teams (Q2 2027) | sandboxed, synthetic data only, every RED finding patched by BLUE | pending |
+| 6 | Physical product | LUKS volume, fingerprint reader (age + source-built yubikey-agent), aluminium case | pending |
+
+### Corrections to the 2026-12-16 design brief (see the brief for the full table)
+- Tails build is `rake build` + Vagrant/libvirt on `gitlab.tails.net` — **not**
+  `rake iso` / live-build / debootstrap; a `--depth 1` clone breaks the build.
+- Tails 7.19 (2026-12-08) = Debian 13, **GNOME 48** — no `startxfce4`, and a
+  root-run desktop unit is wrong; integration is a GNOME autostart `.desktop`.
+- Persistent folder is `/home/amnesia/Persistent`; `persistence.conf` lives at
+  `/live/persistence/TailsData_unlocked/`; session user is `amnesia`.
+- Tor Browser, LibreOffice and Calculator **already ship with Tails** — the
+  brief's `apt-get install tor-browser-launcher` is both wrong (no such Debian
+  package) and unnecessary.
+- `age-plugin-yubikey` is not a stock package → Phase 6 (source build).
+- `rsync --delete` into a persistence folder is gated behind `--force`.
+
+### Verification routine (FINSEC-specific)
+- `scripts/node_modules/.bin/tsx --test artifacts/family-office/src/lib/finsec/__tests__/*.test.ts` → must pass.
+- `pnpm --filter @workspace/family-office run build` → must exit 0.
+- `grep -rn "fetch(\|XMLHttpRequest\|http://\|https://" artifacts/family-office/src/lib/finsec` → must be empty (no network in the engine).
+- Mobile gate (390×844) on `/finsec`: no horizontal overflow, 44 px tap targets, 0 console errors.

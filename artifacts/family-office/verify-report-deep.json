@@ -930,7 +930,7 @@
     "smallTaps": 0,
     "smallTapList": [],
     "consoleErrs": 0,
-    "surfacesOpened": 12,
+    "surfacesOpened": 10,
     "surfaceDetail": {
       "drawer": {
         "docOverflow": 0,
@@ -958,11 +958,6 @@
         "smallTaps": 0
       },
       "btn:Mark all read": {
-        "docOverflow": 0,
-        "realOff": 0,
-        "smallTaps": 0
-      },
-      "btn:AI Chat": {
         "docOverflow": 0,
         "realOff": 0,
         "smallTaps": 0

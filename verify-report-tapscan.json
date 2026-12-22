@@ -1,0 +1,245 @@
+{
+  "/": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 36,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/assets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 24,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/transactions": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 27,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/vault": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/entities": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 21,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/entities/1": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 25,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/projections": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/home-office": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 25,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/research": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 38,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/tax-report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 22,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/report/tax-year": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 22,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/entities/1/tax": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 24,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/admin/audit-log": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 21,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/notifications": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/settings/bank-feed": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 22,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/projections/cash-flow": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/targets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/report/benchmarks": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 19,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/research/watchlist": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 37,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/assets/prices": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 36,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/estate": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/white-label": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/admin/ocr": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/admin/users": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 40,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/report/export-pdf": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 26,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  },
+  "/settings": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 31,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0
+  }
+}

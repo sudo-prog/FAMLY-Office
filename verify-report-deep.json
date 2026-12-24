@@ -1,0 +1,1696 @@
+{
+  "/": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Customize": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:🤖 Auto": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:🔒 Local": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:☁️ Cloud": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Upload document": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close customize widgets": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Net WorthTotal portfolio value and trend": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Asset StatsHoldings count and value": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AllocationAsset allocation donut chart": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Cash FlowIncome vs expenses bars": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Recent ActivityLatest transactions": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/assets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 28,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 18,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Market PricesPrices": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Rebalance": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:New AssetAdd": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/transactions": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 30,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 24,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Tax Summary": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:New TransactionAdd": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:All": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Income": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Expense": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Transfer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/vault": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 24,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Select": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Add Document": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:All": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:pdf": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:contract": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:tax": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:insurance": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:View": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/entities": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 26,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 12,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:New EntityAdd": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/entities/1": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 10,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 25,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 20,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Print / Save PDF": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:General SummaryFull wealth overview": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Legal CounselEntities, deeds & obligatio": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Tax AccountantTax positions & deductible": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Financial AdvisorPortfolio composition": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/projections": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 18,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Analyze": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Conservative": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Moderate": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Aggressive": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/home-office": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 25,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Dashboard": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Invoices": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Clients": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Expenses": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Time Tracker": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Log Time": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Edit entry": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Delete entry": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/research": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 38,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Research": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Saved Reports": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:GitHub": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Business Plan": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Grants": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Components": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Dark-themed portfolio allocation donut c": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:KPI card grid with animated counters — r": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Net worth growth line chart over 5 years": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Bull/Base/Bear scenario comparison table": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/tax-report": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 22,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 18,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:CSV": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:PDF": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Replay Tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report/tax-year": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 22,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 18,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:CSV": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:PDF": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Replay Tour": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/entities/1/tax": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 24,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 16,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Trust Distribution": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Company Comparison": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SMSF Tracker": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/admin/audit-log": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 21,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 12,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:All": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/notifications": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 10,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Mark all read": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/settings/bank-feed": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 22,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 12,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Download Sample CSV": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/projections/cash-flow": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 12,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Export CSV": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/targets": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 14,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:New Target": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Create Target": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Cancel": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report/benchmarks": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 27,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 10,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/research/watchlist": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 37,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Add to Watchlist": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AAPL": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:MSFT": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:GOOGL": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AMZN": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:BTC": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:ETH": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SOL": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:CBA.AX": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:BHP.AX": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SPY": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/assets/prices": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 36,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Equities": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Crypto": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Refresh": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:BTC": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:ETH": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SOL": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:XRP": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:ADA": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:DOGE": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:DOT": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/estate": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 20,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 12,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:New Document": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/white-label": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 14,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Add Office": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Save Configuration": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/admin/ocr": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 23,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 12,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Copy": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Reprocess": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/admin/users": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 39,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 20,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Add Member": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Create User": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Remove": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/report/export-pdf": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 25,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 22,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Print / Save PDF": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Wealth SummaryComplete net worth stateme": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Tax Position ReportIncome, expenses, and": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Portfolio BriefPortfolio composition wit": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Legal Counsel BriefingAsset structure an": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Estate Planning SummaryComprehensive est": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AI Chat": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  },
+  "/settings": {
+    "docOverflow": 0,
+    "realOff": 0,
+    "offList": [],
+    "totalTaps": 30,
+    "smallTaps": 0,
+    "smallTapList": [],
+    "consoleErrs": 0,
+    "surfacesOpened": 30,
+    "surfaceDetail": {
+      "drawer": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "ai": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Close menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Search⌘K": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Open navigation menu": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:USD": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:AUD": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:EUR": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:GBP": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:CAD": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:SGD": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Reset": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Cardstock": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Ink & Foil": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Foil Bronze": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      },
+      "btn:Foil Slate": {
+        "docOverflow": 0,
+        "realOff": 0,
+        "smallTaps": 0
+      }
+    }
+  }
+}
